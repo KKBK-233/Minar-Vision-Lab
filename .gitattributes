@@ -1,0 +1,3 @@
+# csv.DictWriter uses RFC-style CRLF. Preserve those bytes across checkouts.
+*.csv -text whitespace=cr-at-eol
+*.png binary

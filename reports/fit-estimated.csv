@@ -1,0 +1,4 @@
+plan,capacity,estimated_correct,estimated_errors,baseline,difference,low,high
+dynamic,300,268.06,31.94,dynamic,0.0,0.0,0.0
+three,312,231.18,80.82,dynamic,-36.88,-45.08,-28.11
+fit52,312,278.67,33.33,dynamic,10.61,-3.62,24.15

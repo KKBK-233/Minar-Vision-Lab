@@ -1,0 +1,13 @@
+before,after,metric,difference,low,high,wins,losses
+three,fit52,cell,15.162,11.111,19.329,9,0
+three,fit52,line,43.056,35.417,50.0,9,0
+three,fit52,word,19.444,9.722,29.167,6,0
+three,fit52,char,23.264,16.493,29.688,9,0
+dynamic,fit52,cell,-0.463,-5.093,4.051,4,5
+dynamic,fit52,line,-1.389,-13.194,9.722,4,3
+dynamic,fit52,word,-1.389,-6.944,4.167,2,3
+dynamic,fit52,char,-3.472,-8.16,1.042,3,6
+dynamic,three,cell,-15.625,-18.287,-12.847,0,9
+dynamic,three,line,-44.444,-50.694,-36.806,0,9
+dynamic,three,word,-20.833,-27.778,-12.5,0,8
+dynamic,three,char,-26.736,-33.333,-19.792,0,9

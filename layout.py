@@ -1,5 +1,6 @@
 """单层、整数像素的文字排版与 PNG 输出。仅依赖 Python 标准库。"""
 import argparse
+import csv
 import binascii
 import json
 import math
@@ -31,8 +32,28 @@ PLANS={
 }
 assert [len(x) for x in PLANS.values()]==[50,50,52,52,60,68]
 
+def optimized():
+    """沿用历史平滑曲线，搜索 52 行在原高内的起点。"""
+    with (ROOT/'data/smoothed.csv').open(encoding='utf8') as f:
+        utility=[float(r['utility']) for r in csv.DictReader(f)]
+    states={0:(0,[])}
+    for i in range(52):
+        ideal=48+544*i/51
+        next_states={}
+        for y in range(max(47,int(ideal)-6),min(592,int(ideal)+6)+1):
+            options=[(s+utility[y%32]-.025*(y-u==10)-.001*abs(y-ideal),path+[y])
+                     for u,(s,path) in states.items() if not u or 10<=y-u<=13]
+            if options:
+                next_states[y]=max(options)
+        states=next_states
+    return max(states.values())[1]
+
+
+ALL_PLANS={**PLANS,'fit52':optimized()}
+
+
 def draw(rows,plan):
-    starts=PLANS[plan]
+    starts=ALL_PLANS[plan]
     if len(rows)>len(starts):
         raise ValueError(f'{plan} 最多容纳 {len(starts)} 行')
     buf=bytearray(b'\xff'*(3*W*H))
@@ -88,7 +109,7 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument('input',type=Path)
     cli.add_argument('output',type=Path)
-    cli.add_argument('--plan',choices=list(PLANS),default='three')
+    cli.add_argument('--plan',choices=list(ALL_PLANS),default='three')
     args=cli.parse_args()
     lines=[s.split() for s in args.input.read_text(encoding='utf8').splitlines() if s.strip()]
     if not lines:

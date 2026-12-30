@@ -1,0 +1,7 @@
+plan,capacity,estimated_correct,estimated_errors,baseline,difference,low,high
+fixed,300,247.14,52.86,fixed,0.0,0.0,0.0
+dynamic,300,265.62,34.38,fixed,18.49,6.51,29.69
+offset,312,250.3,61.7,fixed,3.17,-11.44,16.89
+three,312,228.94,83.06,fixed,-18.2,-32.45,-5.33
+seven,360,249.06,110.94,fixed,1.93,-12.24,17.29
+four,408,234.52,173.48,fixed,-12.61,-36.56,10.86

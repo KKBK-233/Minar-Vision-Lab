@@ -1,4 +1,4 @@
-"""运行 python -m unittest，添加 VERIFY_ALL=1 可验证全部 72 张原始图。"""
+"""运行 python -m unittest，添加 VERIFY_ALL=1 可验证全部 99 张原始图。"""
 import csv
 import hashlib
 import os
@@ -8,6 +8,7 @@ import zlib
 from collections import Counter
 
 from experiment import make,question
+from followup import followup,PLANS as EXTRA
 from layout import ROOT,W,H,PLANS,draw,png
 from score import ANSWERS,load_answers,grade,summarize
 
@@ -64,6 +65,57 @@ class LayoutTests(unittest.TestCase):
             decoded=zlib.decompress(img[41:41+n])
             self.assertEqual(len(decoded),H*(1+3*W))
             self.assertEqual(raw,b''.join(decoded[j+1:j+1+3*W]for j in range(0,len(decoded),1+3*W)))
+
+    def test_followup(self):
+        group=followup()
+        self.assertEqual(len(group),27)
+        self.assertEqual(len(EXTRA['fit52']),52)
+        with (ROOT/'data/followup.csv').open(encoding='utf8')as f:
+            manifest={v['name']:v for v in csv.DictReader(f)}
+        for i in range(1,4):
+            own=[p for p in group if p['reader']==i]
+            self.assertEqual(Counter(p['plan']for p in own),{k:3 for k in EXTRA})
+        for p in group:
+            shared=group[(p['page']-1)*3]
+            self.assertEqual(shared['shared'],p['shared'])
+            self.assertEqual(shared['copies'],p['copies'])
+            self.assertEqual(shared['rows'][:50],p['rows'][:50])
+            self.assertEqual(len(set(p['ask']+[n for n,c in p['copies']])),26)
+            if p['page']==1 or os.environ.get('VERIFY_ALL')=='1':
+                raw,hits=draw(p['rows'],p['plan'])
+                self.assertEqual(sum(hits),0)
+                self.assertEqual(hashlib.sha256(raw).hexdigest(),manifest[p['name']]['rgb_sha256'])
+
+    @unittest.skipUnless((ROOT/'reports/fit-summary.csv').exists(),'追加答卷尚未收齐')
+    def test_fit_scoring(self):
+        s,d=grade(followup(),load_answers(ANSWERS,'F',3))
+        self.assertEqual(len(d),27*26)
+        with (ROOT/'reports/fit-summary.csv').open(encoding='utf8')as f:
+            rows=summarize(s,EXTRA,ROOT/'data/followup.csv')
+            self.assertEqual(list(csv.DictReader(f)),[{k:str(v)for k,v in r.items()}for r in rows])
+
+    def test_neighborhood(self):
+        from neighbors import neighbors
+        perfect = {p['name']: [p['rows'][r-1][0] for r in p['ask']] +
+                   [p['rows'][r-1][1][j-1] for r,j in p['copies']] for p in self.pages}
+        summary = neighbors(self.pages, perfect, PLANS)
+        self.assertTrue(all(x['pct'] == 100 for x in summary))
+        for plan in PLANS:
+            total = sum(6 for p in self.pages if p['plan'] == plan for r in p['shared'] if 2 <= r <= 49)
+            for feature in ('color', 'slant'):
+                rows = [x for x in summary if x['feature'] == feature and x['plan'] == plan]
+                self.assertEqual(total, sum(x['n'] for x in rows if x['cycle_row'] == 'all'))
+                if plan in ('three','offset'):
+                    self.assertEqual(total, sum(x['n'] for x in rows if x['cycle_row'] != 'all'))
+
+    def test_examples(self):
+        for plan in ('fixed','dynamic','three','offset','fit52','seven','four'):
+            from layout import ALL_PLANS
+            rows=make()[0]['rows'][:len(ALL_PLANS[plan])]
+            rgb,_=draw(rows,plan)
+            path=ROOT/'examples'/(plan+'.png')
+            self.assertEqual(zlib.decompress(path.read_bytes()[41:-16]),
+                             zlib.decompress(png(rgb)[41:-16]))
 
     def test_excess(self):
         with self.assertRaises(ValueError):

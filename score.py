@@ -12,15 +12,15 @@ ANSWERS=ROOT/'data'/'answers'
 COUNTS={'cell':96,'line':16,'word':8,'char':64,'extra':12}
 
 
-def load_answers(folder):
+def load_answers(folder,prefix="R",count=6):
     rows={}
-    for i in range(1,7):
-        path=folder/f'R{i}.ans'
+    for i in range(1,count+1):
+        path=folder/f'{prefix}{i}.ans'
         for line in path.read_text(encoding='utf8').splitlines():
             if not line.strip():
                 continue
             name,*groups=line.split()
-            if name in rows or not name.startswith(f'R{i}') or len(groups)!=26:
+            if name in rows or not name.startswith(f'{prefix}{i}') or len(groups)!=26:
                 raise ValueError(f'{path.name} 题号或题数错误 {name}')
             if not all(re.fullmatch('[ABCD]{6}',a)for a in groups[:18]):
                 raise ValueError(f'{name} 样式格式错误')
@@ -57,34 +57,35 @@ def grade(pages,answers):
     return summary,details
 
 
-def compare(pages):
+def compare(pages,pairs=None):
     # 同一份内容下不同版本由不同会话作答。配对单位是来源页。
     rng=random.Random(919228)
-    draws=[rng.choices(range(12),k=12)for _ in range(20000)]
+    size=len({p["page"]for p in pages})
+    draws=[rng.choices(range(size),k=size)for _ in range(20000)]
     effects=[]
-    for a,b in [('fixed','three'),('dynamic','three'),('offset','three'),('three','seven'),
+    for a,b in pairs or [('fixed','dynamic'),('fixed','offset'),('fixed','three'),('dynamic','three'),('offset','three'),('three','seven'),
                 ('three','four'),('fixed','seven'),('fixed','four')]:
         for metric,n in list(COUNTS.items())[:4]:
             def series(m):
                 return {s['page']:s[metric]for s in pages if s['plan']==m}
             x,y=series(a),series(b)
-            delta=[y[i]-x[i]for i in range(1,13)]
+            delta=[y[i]-x[i]for i in range(1,size+1)]
             rates=sorted(sum(delta[i]for i in d)for d in draws)
             def pct(k):
-                return round(k*100/(12*n),3)
+                return round(k*100/(size*n),3)
             effects.append(dict(before=a,after=b,metric=metric,difference=pct(sum(delta)),
                                 low=pct(rates[499]),high=pct(rates[19499]),
                                 wins=sum(k>0 for k in delta),losses=sum(k<0 for k in delta)))
     return effects
 
 
-def summarize(scores):
-    with (ROOT/'data'/'manifest.csv').open(encoding='utf8') as f:
+def summarize(scores,plans=PLANS,manifest=ROOT/'data'/'manifest.csv'):
+    with manifest.open(encoding='utf8') as f:
         images=list(csv.DictReader(f))
     if {x['name']:x['plan']for x in images}!={x['name']:x['plan']for x in scores}:
         raise ValueError('图像分配与计分配置不符')
     records=[]
-    for plan,ys in PLANS.items():
+    for plan,ys in plans.items():
         sub=[r for r in scores if r['plan']==plan]
         rec=dict(plan=plan,rows=len(ys),fields=len(ys)*6,
                  conflicts=sum(int(x['conflicts'])for x in images if x['plan']==plan))
