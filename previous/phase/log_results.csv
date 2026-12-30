@@ -1,0 +1,4 @@
+method,total,ok,A_total,A,B_total,B,C_total,C,D_total,D,event,code,chars,indexed_ID
+base,264,205,72,57,72,59,72,70,48,19,61,68,310,129
+combined,264,234,72,64,72,64,72,71,48,35,66,70,366,135
+text,264,264,72,72,72,72,72,72,48,48,72,72,384,144

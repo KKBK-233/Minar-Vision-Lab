@@ -1,0 +1,4 @@
+method,n,found,found_pct,exact,exact_pct,code,code_pct
+base,120,117,97.5,116,96.667,116,96.667
+combined,120,116,96.667,115,95.833,116,96.667
+prefix,120,118,98.333,115,95.833,115,95.833
