@@ -1,6 +1,10 @@
 # Minar Vision Lab
 
-在同一张图里放更多文字，模型还能读对多少？这里用合成样本测试**行距、像素位置和上下行干扰**。灵感来自 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar)。这是独立实验，未使用上游题库。
+**Astra 实验记录** · [历次结果与复算入口](previous/README.md) · [Opus 复测指南](OPUS.md) · [最新两轮答卷](data/answers/)
+
+本仓库现有的模型读图成绩来自 **Astra** 会话。名称按实验时的会话标注，未独立核验具体服务端版本或各子智能体的后端。程序还原像素、索引回查与预算估算单列。**Opus 尚未复测**，现在没有跨模型排名。
+
+在同一张图里放更多文字，模型还能读对多少？我们从字形粘连、双层叠色和偏移开始，又测试了底纹、倾角、索引、行距、画布及白边。下方两轮只用单层合成样本。灵感来自 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar)。这是独立实验，未使用上游题库。
 
 [下载离线复核页](https://github.com/KKBK-233/Minar-Vision-Lab/raw/refs/heads/main/tools/Minar-review.html) · [实验方法](METHODS.md) · [原始答卷](data/answers/) · [盲测说明](BLIND.md) · [画布与白边](previous/canvas/)
 
@@ -90,10 +94,16 @@ python viewer.py
 
 打开 [Minar-review.html](tools/Minar-review.html) 的本地副本可逐题定位、切换排版并导出原图。用 `VERIFY_ALL=1 python -m unittest` 校验全部原图。可选的 `node tools/check-viewer.cjs` 检查复核页能否逐像素重建 99 张图。
 
-## 前两轮实验
+## 历次试验
+
+[完整实验索引](previous/README.md) 包含每轮题型、结果、原始记录和复算范围。早期三层试读只有当时的汇总，单独标明。
+
+- [初次试读与字母表](previous/vision-test/) · [叠色与三层](previous/pilots/) · [18 色初筛](previous/palette/) · [字号与颜色](previous/size-color/)
+- [双层去黑色](previous/two-inks/) · [C 组混色、偏移与连续行](previous/c-study/RESULTS.md) · [错字表](previous/c-study/mistakes.csv)
+- [连续排版与日志](previous/compact/) · [隔行底色与 ID 宽度](previous/rows/) · [倾角与索引](previous/angles/) · [四态识别](previous/four-states/)
 
 - [位置、行距与合成日志](previous/phase/) · [单层实验图](reports/Minar-single-result.png)
-- [画布尺寸与白边对照](previous/canvas/) · [重算历史成绩](previous/)
+- [画布尺寸与白边对照](previous/canvas/) · [重算历史成绩](previous/README.md#复算位置与画布两轮)
 - [离线排版工具](tools/Minar-single-lab.html) 和 [白边试验工具](tools/Minar-padding.html) 下载后在浏览器打开。两者对应历史实验。
 
 ![三种画布的周期对照](reports/Minar-canvas.png)

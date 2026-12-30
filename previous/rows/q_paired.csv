@@ -1,0 +1,6 @@
+mode,a,b,both,a_only,b_only,neither
+A,ref6,slot9,11,7,12,6
+B,ref6,slot9,28,3,5,0
+C,ref6,slot9,25,3,7,1
+D,ref6,slot9,33,1,2,0
+all,ref6,slot9,97,14,26,7

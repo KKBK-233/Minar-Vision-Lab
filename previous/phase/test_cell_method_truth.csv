@@ -1,0 +1,17 @@
+method,truth,n,ok,ok_pct
+base,A,448,364,81.25
+base,B,420,330,78.571
+base,C,427,350,81.967
+base,D,433,373,86.143
+combined,A,448,383,85.491
+combined,B,420,351,83.571
+combined,C,427,359,84.075
+combined,D,433,394,90.993
+inks,A,448,345,77.009
+inks,B,420,320,76.19
+inks,C,427,337,78.923
+inks,D,433,375,86.605
+position,A,448,390,87.054
+position,B,420,347,82.619
+position,C,427,369,86.417
+position,D,433,401,92.61

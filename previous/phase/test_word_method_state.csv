@@ -1,0 +1,17 @@
+method,state,n,ok,ok_pct
+base,A,48,20,41.667
+base,B,48,1,2.083
+base,C,48,14,29.167
+base,D,48,0,0
+combined,A,48,22,45.833
+combined,B,48,26,54.167
+combined,C,48,20,41.667
+combined,D,48,23,47.917
+inks,A,48,19,39.583
+inks,B,48,22,45.833
+inks,C,48,14,29.167
+inks,D,48,16,33.333
+position,A,48,25,52.083
+position,B,48,4,8.333
+position,C,48,20,41.667
+position,D,48,1,2.083

@@ -1,0 +1,4 @@
+﻿condition,n,red,blue,both,none,correct,wrongLayer,fullred,fullblue,full
+base,1152,672,646,379,213,1318,130,5,4,0
+examples,1152,670,634,384,232,1304,129,4,1,0
+legend,1152,666,621,362,227,1287,115,2,3,0

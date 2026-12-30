@@ -1,5 +1,7 @@
 # Minar 画布、白边与纵向周期
 
+> **Astra** · 现有盲答按实验会话标注，具体后端版本未独立核验。[Opus 复测指南](../../OPUS.md)，尚无 Opus 成绩。
+
 2026-12-29。先看[画布对照图](../../reports/Minar-canvas.png)。[Minar-padding.html](../../tools/Minar-padding.html) 是离线试验工具，能在本地给 PNG 的顶部和左侧主动补边。下载后直接打开即可，默认显示 C 组第一份内容的原图加 4 px 白边。Minar-canvas.png 是三种画布的周期比较。
 
 ## 数据与盲读

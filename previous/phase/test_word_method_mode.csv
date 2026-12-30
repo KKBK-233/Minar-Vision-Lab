@@ -1,0 +1,9 @@
+method,mode,n,ok,ok_pct
+base,four,96,15,15.625
+base,mixed,96,20,20.833
+combined,four,96,47,48.958
+combined,mixed,96,44,45.833
+inks,four,96,38,39.583
+inks,mixed,96,33,34.375
+position,four,96,24,25.0
+position,mixed,96,26,27.083

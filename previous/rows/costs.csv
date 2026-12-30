@@ -1,0 +1,127 @@
+phase,domain,name,style,width,height,bytes,original,compacted,image_est,guide,total_est,saving_pct,guide_text
+plan,R,R11,white,344,404,26172,1266,1266,171.6,24,196,84.52,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R21,gray,344,404,27558,1266,1266,171.6,24,196,84.52,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R31,tint,344,404,27813,1266,1266,171.6,24,196,84.52,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R12,gray,344,404,27436,1279,1279,171.6,24,196,84.68,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R22,tint,344,404,27793,1279,1279,171.6,24,196,84.68,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R32,white,344,404,26276,1279,1279,171.6,24,196,84.68,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R13,tint,344,404,27958,1287,1287,171.6,24,196,84.77,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R23,white,344,404,26471,1287,1287,171.6,24,196,84.77,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R33,gray,344,404,27755,1287,1287,171.6,24,196,84.77,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R14,gray,344,404,27781,1289,1289,171.6,24,196,84.79,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R24,tint,344,404,27952,1289,1289,171.6,24,196,84.79,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R34,white,344,404,26602,1289,1289,171.6,24,196,84.79,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R15,white,344,404,26155,1296,1296,171.6,24,196,84.88,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R25,gray,344,404,27545,1296,1296,171.6,24,196,84.88,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R35,tint,344,404,27847,1296,1296,171.6,24,196,84.88,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R16,tint,344,404,28147,1270,1270,171.6,24,196,84.57,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R26,white,344,404,26636,1270,1270,171.6,24,196,84.57,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,R,R36,gray,344,404,27959,1270,1270,171.6,24,196,84.57,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+plan,L,L11,tint,658,587,67984,3846,3050,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L21,white,658,587,61554,3846,3050,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L31,gray,658,587,67636,3846,3050,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L12,white,658,587,61660,3859,3066,478.8,34,513,86.71,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L22,gray,658,587,67633,3859,3066,478.8,34,513,86.71,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L32,tint,658,587,68106,3859,3066,478.8,34,513,86.71,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L13,gray,658,587,67257,3845,3041,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L23,tint,658,587,67860,3845,3041,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L33,white,658,587,61215,3845,3041,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L14,tint,658,587,67747,3843,3050,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L24,white,658,587,61083,3843,3050,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L34,gray,658,587,67240,3843,3050,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L15,gray,658,587,67833,3853,3054,478.8,34,513,86.69,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L25,tint,658,587,68272,3853,3054,478.8,34,513,86.69,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L35,white,658,587,61740,3853,3054,478.8,34,513,86.69,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L16,white,658,587,61495,3858,3050,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L26,gray,658,587,67541,3858,3050,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+plan,L,L36,tint,658,587,68103,3858,3050,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,R,R17,gray,344,404,27467,1285,1285,171.6,24,196,84.75,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R27,large,400,440,33417,1285,1285,218.4,24,243,81.09,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R37,white,344,404,26247,1285,1285,171.6,24,196,84.75,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R18,large,400,440,33453,1298,1298,218.4,24,243,81.28,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R28,white,344,404,26365,1298,1298,171.6,24,196,84.9,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R38,gray,344,404,27614,1298,1298,171.6,24,196,84.9,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R19,white,344,404,26599,1287,1287,171.6,24,196,84.77,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R29,gray,344,404,27807,1287,1287,171.6,24,196,84.77,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,R,R39,large,400,440,33594,1287,1287,218.4,24,243,81.12,Read the rows beneath the first reference line. Preserve case. Red means digit 0. Blue means digit 1.
+confirm,L,L17,large,767,640,76275,3845,3046,576.0,34,610,84.14,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L27,white,658,587,61170,3845,3046,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L37,tint,658,587,67922,3845,3046,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L18,white,658,587,61373,3842,3052,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L28,tint,658,587,67849,3842,3052,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L38,large,767,640,76112,3842,3052,576.0,34,610,84.12,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L19,tint,658,587,68006,3847,3046,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L29,large,767,640,76386,3847,3046,576.0,34,610,84.14,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+confirm,L,L39,white,658,587,61141,3847,3046,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P11,move,658,587,61540,3873,3071,478.8,34,513,86.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P21,usual,658,587,61443,3873,3071,478.8,34,513,86.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P31,flip,658,587,61594,3873,3071,478.8,34,513,86.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P12,usual,658,587,61147,3837,3026,478.8,34,513,86.63,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P22,flip,658,587,61092,3837,3026,478.8,34,513,86.63,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P32,move,658,587,61150,3837,3026,478.8,34,513,86.63,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P13,flip,658,587,61372,3847,3047,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P23,move,658,587,61354,3847,3047,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P33,usual,658,587,61421,3847,3047,478.8,34,513,86.66,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P14,usual,658,587,62091,3856,3046,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P24,flip,658,587,62050,3856,3046,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P34,move,658,587,62091,3856,3046,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P15,move,658,587,61933,3852,3052,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P25,usual,658,587,61881,3852,3052,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P35,flip,658,587,61879,3852,3052,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P16,flip,658,587,61256,3866,3067,478.8,34,513,86.73,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P26,move,658,587,61161,3866,3067,478.8,34,513,86.73,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+position,P,P36,usual,658,587,61017,3866,3067,478.8,34,513,86.73,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M11,slot7,608,626,64800,3872,3070,456.0,34,490,87.35,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M21,slot9,640,726,72581,3872,3070,552.0,34,586,84.87,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M31,ref6,658,587,61296,3872,3070,478.8,34,513,86.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M12,slot9,640,726,72710,3851,3054,552.0,34,586,84.78,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M22,ref6,658,587,61815,3851,3054,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M32,slot7,608,626,64687,3851,3054,456.0,34,490,87.28,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M13,ref6,658,587,61411,3851,3052,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M23,slot7,608,626,64359,3851,3052,456.0,34,490,87.28,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M33,slot9,640,726,72491,3851,3052,552.0,34,586,84.78,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M14,slot7,608,626,64607,3843,3041,456.0,34,490,87.25,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M24,slot9,640,726,72742,3843,3041,552.0,34,586,84.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M34,ref6,658,587,61616,3843,3041,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M15,ref6,658,587,61231,3843,3046,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M25,slot7,608,626,64075,3843,3046,456.0,34,490,87.25,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M35,slot9,640,726,71961,3843,3046,552.0,34,586,84.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M16,slot9,640,726,71977,3849,3049,552.0,34,586,84.78,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M26,ref6,658,587,61454,3849,3049,478.8,34,513,86.67,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+bonus,M,M36,slot7,608,626,64064,3849,3049,456.0,34,490,87.27,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V11,large,767,640,76670,3857,3052,576.0,34,610,84.18,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V21,slot7,608,626,64573,3857,3052,456.0,34,490,87.3,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V31,stripe7,608,626,70365,3857,3052,456.0,34,490,87.3,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V12,stripe7,608,626,70051,3843,3041,456.0,34,490,87.25,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V22,large,767,640,77000,3843,3041,576.0,34,610,84.13,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V32,slot7,608,626,64543,3843,3041,456.0,34,490,87.25,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V13,slot7,608,626,63888,3845,3043,456.0,34,490,87.26,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V23,stripe7,608,626,69591,3845,3043,456.0,34,490,87.26,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V33,large,767,640,75971,3845,3043,576.0,34,610,84.14,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V14,large,767,640,76818,3824,3026,576.0,34,610,84.05,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V24,slot7,608,626,64948,3824,3026,456.0,34,490,87.19,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V34,stripe7,608,626,70440,3824,3026,456.0,34,490,87.19,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V15,slot7,608,626,64512,3822,3017,456.0,34,490,87.18,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V25,stripe7,608,626,70043,3822,3017,456.0,34,490,87.18,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V35,large,767,640,76921,3822,3017,576.0,34,610,84.04,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V16,stripe7,608,626,70071,3846,3050,456.0,34,490,87.26,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V26,large,767,640,76562,3846,3050,576.0,34,610,84.14,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+validation,V,V36,slot7,608,626,64426,3846,3050,456.0,34,490,87.26,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q11,ref6,658,587,61829,3857,3056,478.8,34,513,86.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q21,slot9,640,726,72779,3857,3056,552.0,34,586,84.81,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q31,text,0,0,5474,3857,3056,0.0,0,3056,20.77,
+queries,Q,Q12,slot9,640,726,72432,3850,3047,552.0,34,586,84.78,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q22,text,0,0,5474,3850,3047,0.0,0,3047,20.86,
+queries,Q,Q32,ref6,658,587,61732,3850,3047,478.8,34,513,86.68,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q13,text,0,0,5474,3854,3054,0.0,0,3054,20.76,
+queries,Q,Q23,ref6,658,587,61315,3854,3054,478.8,34,513,86.69,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q33,slot9,640,726,72353,3854,3054,552.0,34,586,84.8,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q14,ref6,658,587,61389,3843,3035,478.8,34,513,86.65,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q24,slot9,640,726,72252,3843,3035,552.0,34,586,84.75,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q34,text,0,0,5474,3843,3035,0.0,0,3035,21.03,
+queries,Q,Q15,text,0,0,5474,3830,3034,0.0,0,3034,20.78,
+queries,Q,Q25,ref6,658,587,61387,3830,3034,478.8,34,513,86.61,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q35,slot9,640,726,72433,3830,3034,552.0,34,586,84.7,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q16,slot9,640,726,72509,3840,3042,552.0,34,586,84.74,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.
+queries,Q,Q26,text,0,0,5474,3840,3042,0.0,0,3042,20.78,
+queries,Q,Q36,ref6,658,587,61716,3840,3042,478.8,34,513,86.64,Read the two columns of logs in order down each column. Use the header to expand compact rows if present. Red means digit 0. Blue means digit 1.

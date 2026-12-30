@@ -1,0 +1,4 @@
+method,n_high,n_low,high_ok,low_ok,advantage,lower,upper,pair_wins,mse_adv,mse_lo,mse_hi
+origin,936,864,838,692,9.437,5.087,14.049,,0.3441,-0.008,0.724
+inside,972,828,862,656,9.456,7.072,11.499,,0.3011,0.089,0.509
+extend,972,828,880,668,9.859,6.94,13.122,,0.3613,0.126,0.58

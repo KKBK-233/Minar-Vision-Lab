@@ -1,0 +1,4 @@
+﻿from,to,metric,delta_pp,lo,hi,win,tie,loss
+two11,black14,both,5.903,3.472,8.507,14,3,1
+two11,black11,both,0.347,-3.472,3.472,8,5,5
+black14,black11,both,-5.556,-9.028,-2.431,2,4,12

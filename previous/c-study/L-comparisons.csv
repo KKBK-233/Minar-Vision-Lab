@@ -1,0 +1,4 @@
+﻿from,to,metric,delta_pp,lo,hi,win,tie,loss
+base,legend,both,-1.476,-4.514,1.649,10,8,18
+base,examples,both,0.434,-2.17,2.951,16,6,14
+legend,examples,both,1.91,-0.781,4.601,18,6,12

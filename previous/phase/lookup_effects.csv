@@ -1,0 +1,7 @@
+task,a,b,n,a_correct,b_correct,a_only,b_only,diff,low,high,b_wins,b_losses,by_page
+found,base,combined,120,117,116,4,3,-0.83,-4.17,2.5,2,3,-1 0 0 1 -1 0 0 0 -1 0 0 1
+found,base,prefix,120,117,118,2,3,0.83,-2.5,4.17,3,2,0 1 -1 1 0 -1 0 0 0 0 0 1
+found,combined,prefix,120,116,118,2,4,1.67,-2.5,5.83,4,2,1 1 -1 0 1 -1 0 0 1 0 0 0
+exact,base,combined,120,116,115,5,4,-0.83,-5.0,3.33,3,4,-1 1 0 1 -1 -1 0 0 -1 0 0 1
+exact,base,prefix,120,116,115,5,4,-0.83,-5.0,4.17,2,4,0 2 -1 1 -1 -1 0 0 0 0 -1 0
+exact,combined,prefix,120,115,115,5,5,0.0,-4.17,4.17,3,3,1 1 -1 0 0 0 0 0 1 0 -1 -1

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Minar Vision Lab · 逐行复核</title>
+<title>Minar Vision Lab · Astra 逐行复核</title>
 <style>
 :root{--ink:#153144;--sub:#506777;--teal:#006d61;--line:#d8e4e6;--mint:#e0f3ef;--red:#a63717}
 *{box-sizing:border-box}
@@ -30,7 +30,7 @@ aside{margin:16px 0;color:var(--sub);font-size:13px}
 @media(max-width:850px){section{grid-template-columns:1fr}main{padding:14px}article{padding:13px}td,th{padding:6px 3px;font-size:13px}nav{gap:9px}nav label{max-width:100%}}
 </style></head>
 <body><main>
-<header><small>MINAR　/　VISION LAB</small><h1>盲测原图与答卷</h1>
+<header><small>MINAR　/　VISION LAB</small><h1>Astra 盲测原图与答卷</h1>
 <p>选择同一页的不同排版，对照读者的原始回答。点击一条记录，在图中定位对应的行或字段。</p></header>
 <nav><label>实验<select id="stage"></select></label><label>来源页<select id="page"></select></label><label>排版<select id="plan"></select></label></nav>
 <section><article>
@@ -43,7 +43,7 @@ aside{margin:16px 0;color:var(--sub);font-size:13px}
 <div id="summary"></div>
 <table><thead><tr><th>行 / 列</th><th>原文</th><th>盲答</th><th>对位</th></tr></thead><tbody id="body"></tbody></table>
 <p class="hint">下划线标出读错的位置。星号表示补充题，未计入共同题。原图从字模生成，定位框不会写入下载文件。</p></article></section>
-<aside>主试验有 12 份内容、6 种排版，追加试验有 9 份新内容、3 种排版。读者在同一轮只看到每份内容的一种版本。两轮不可跨页配对。此页面含真值，仅用于复核。所有数据与代码都在本地运行。</aside>
+<aside>Astra 为会话标签，后端版本未独立核验。主试验有 12 份内容、6 种排版，追加试验有 9 份新内容、3 种排版。读者在同一轮只看到每份内容的一种版本。两轮不可跨页配对。此页面含真值，仅用于复核。所有数据与代码都在本地运行。</aside>
 </main>
 <script>
 'use strict'

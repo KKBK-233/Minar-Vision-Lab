@@ -1,0 +1,19 @@
+stage,task,a,b,both,a_only,b_only,neither,by_page
+J,A,upright,prefix,70,1,1,0,0 0 0 -1 1 0 0 0 0
+J,B,upright,prefix,69,0,3,0,0 1 0 0 1 0 1 0 0
+J,C,upright,prefix,71,0,1,0,1 0 0 0 0 0 0 0 0
+J,A,upright,flag,71,0,1,0,0 0 0 0 1 0 0 0 0
+J,B,upright,flag,69,0,2,1,0 0 0 0 1 0 1 0 0
+J,C,upright,flag,71,0,1,0,1 0 0 0 0 0 0 0 0
+J,A,prefix,flag,71,0,1,0,0 0 0 1 0 0 0 0 0
+J,B,prefix,flag,71,1,0,0,0 -1 0 0 0 0 0 0 0
+J,C,prefix,flag,72,0,0,0,0 0 0 0 0 0 0 0 0
+K,absent,upright,lean10,34,17,7,14,-1 0 -1 -2 1 -1 -1 -1 -4
+K,plain,upright,lean10,63,4,4,1,-2 2 -1 2 0 -1 0 0 0
+K,twin,upright,lean10,41,8,4,19,-1 0 -1 0 -2 1 0 -1 0
+K,absent,upright,italic,34,17,10,11,-2 -2 0 -1 0 -1 1 0 -2
+K,plain,upright,italic,67,0,5,0,0 2 0 2 0 0 1 0 0
+K,twin,upright,italic,40,9,5,18,0 0 -3 0 0 1 0 0 -2
+K,absent,lean10,italic,33,8,11,20,-1 -2 1 1 -1 0 2 1 2
+K,plain,lean10,italic,67,0,5,0,2 0 1 0 0 1 1 0 0
+K,twin,lean10,italic,39,6,6,21,1 0 -2 0 2 0 0 1 -2

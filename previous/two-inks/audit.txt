@@ -1,0 +1,19 @@
+{'mode': 'A', 'n': 576, 'first': 399, 'blue': 334, 'both': 234, 'only1': 165, 'only2': 100, 'none': 77, 'leak1': 18, 'leak2': 19, 'full_first': 3, 'full_blue': 5, 'full_both': 0}
+[69.3, 58.0, 40.6]
+{'mode': 'B', 'n': 576, 'first': 353, 'blue': 396, 'both': 246, 'only1': 107, 'only2': 150, 'none': 73, 'leak1': 18, 'leak2': 14, 'full_first': 2, 'full_blue': 8, 'full_both': 1}
+[61.3, 68.8, 42.7]
+{'mode': 'C', 'n': 576, 'first': 370, 'blue': 357, 'both': 234, 'only1': 136, 'only2': 123, 'none': 83, 'leak1': 25, 'leak2': 18, 'full_first': 4, 'full_blue': 3, 'full_both': 0}
+[64.2, 62.0, 40.6]
+0 1 first paired Counter({0: 422, -1: 100, 1: 54}) blocks Counter({-1: 13, 1: 4, 0: 1})
+0 1 blue paired Counter({0: 402, 1: 118, -1: 56}) blocks Counter({1: 13, -1: 4, 0: 1})
+0 1 both paired Counter({0: 390, 1: 99, -1: 87}) blocks Counter({1: 9, -1: 9})
+reader joint totals [[88, 75, 71], [87, 71, 88]]
+1 2 first paired Counter({0: 409, 1: 92, -1: 75}) blocks Counter({1: 10, -1: 5, 0: 3})
+1 2 blue paired Counter({0: 395, -1: 110, 1: 71}) blocks Counter({-1: 11, 1: 4, 0: 3})
+1 2 both paired Counter({0: 392, -1: 98, 1: 86}) blocks Counter({-1: 8, 1: 7, 0: 3})
+reader joint totals [[87, 71, 88], [75, 76, 83]]
+0 2 first paired Counter({0: 439, -1: 83, 1: 54}) blocks Counter({-1: 12, 1: 5, 0: 1})
+0 2 blue paired Counter({0: 395, 1: 102, -1: 79}) blocks Counter({1: 10, -1: 5, 0: 3})
+0 2 both paired Counter({0: 404, 1: 86, -1: 86}) blocks Counter({-1: 7, 1: 7, 0: 4})
+reader joint totals [[88, 75, 71], [75, 76, 83]]
+Distinct RGB in A B C: [ 8, 12, 16 ] C pixels 95904 layer mismatches 0 C exact strings 144 / 144

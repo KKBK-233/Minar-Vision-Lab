@@ -1,0 +1,85 @@
+phase,domain,a,b,metric,both,a_only,b_only,neither,page_deltas,b_higher,equal,b_lower
+bonus,M,ref6,slot7,all_ok,23,6,29,14,2 2 4 5 3 7,6,0,0
+bonus,M,ref6,slot7,chars,484,32,52,8,2 2 -10 8 2 16,5,0,1
+bonus,M,ref6,slot7,shift,0,0,2,70,0 0 2 0 0 0,1,5,0
+bonus,M,ref6,slot7,strings,26,5,27,14,2 3 3 5 2 7,6,0,0
+bonus,M,ref6,slot9,all_ok,23,6,32,11,2 5 4 8 2 5,6,0,0
+bonus,M,ref6,slot9,chars,504,12,52,8,3 9 4 9 1 14,6,0,0
+bonus,M,ref6,slot9,shift,0,0,0,72,0 0 0 0 0 0,0,6,0
+bonus,M,ref6,slot9,strings,26,5,31,10,2 6 3 8 2 5,6,0,0
+bonus,M,slot7,slot9,all_ok,44,8,11,9,0 3 0 3 -1 -2,2,2,2
+bonus,M,slot7,slot9,chars,521,15,35,5,1 7 14 1 -1 -2,4,0,2
+bonus,M,slot7,slot9,shift,0,2,0,70,0 0 -2 0 0 0,0,5,1
+bonus,M,slot7,slot9,strings,46,7,11,8,0 3 0 3 0 -2,2,3,1
+confirm,L,tint,large,all_ok,8,4,18,6,1 9 4,3,0,0
+confirm,L,tint,large,chars,223,9,53,3,18 17 9,3,0,0
+confirm,L,tint,large,shift,0,2,0,34,-2 0 0,0,2,1
+confirm,L,tint,large,strings,8,4,19,5,2 9 4,3,0,0
+confirm,L,white,large,all_ok,9,6,17,4,1 8 2,3,0,0
+confirm,L,white,large,chars,238,10,38,2,5 22 1,3,0,0
+confirm,L,white,large,shift,0,0,0,36,0 0 0,0,3,0
+confirm,L,white,large,strings,10,5,17,4,2 8 2,3,0,0
+confirm,L,white,tint,all_ok,9,6,3,18,0 -1 -2,0,1,2
+confirm,L,white,tint,chars,212,36,20,20,-13 5 -8,1,0,2
+confirm,L,white,tint,shift,0,0,2,34,2 0 0,1,2,0
+confirm,L,white,tint,strings,9,6,3,18,0 -1 -2,0,1,2
+confirm,R,gray,large,all_ok,0,1,5,24,0 2 2,2,1,0
+confirm,R,gray,large,chars,1249,41,128,22,30 25 32,3,0,0
+confirm,R,gray,large,shift,0,0,0,30,0 0 0,0,3,0
+confirm,R,gray,large,strings,79,18,55,28,13 11 13,3,0,0
+confirm,R,white,gray,all_ok,1,2,0,27,-1 0 -1,0,1,2
+confirm,R,white,gray,chars,1215,85,75,65,-5 4 -9,1,0,2
+confirm,R,white,gray,shift,0,0,0,30,0 0 0,0,3,0
+confirm,R,white,gray,strings,69,33,28,50,-6 5 -4,1,0,2
+confirm,R,white,large,all_ok,1,2,4,23,-1 2 1,2,0,1
+confirm,R,white,large,chars,1262,38,115,25,25 29 23,3,0,0
+confirm,R,white,large,shift,0,0,0,30,0 0 0,0,3,0
+confirm,R,white,large,strings,85,17,49,29,7 16 9,3,0,0
+plan,L,gray,tint,all_ok,23,8,13,28,0 3 3 -3 2 0,3,2,1
+plan,L,gray,tint,chars,449,32,48,47,2 3 17 -18 2 10,5,0,1
+plan,L,gray,tint,shift,2,2,2,66,0 0 -2 2 0 0,1,4,1
+plan,L,gray,tint,strings,24,7,14,27,1 3 4 -3 2 0,4,1,1
+plan,L,white,gray,all_ok,20,5,11,36,2 0 0 3 0 1,3,3,0
+plan,L,white,gray,chars,417,56,64,39,0 14 -12 18 -5 -7,2,1,3
+plan,L,white,gray,shift,0,4,4,64,0 -2 2 -2 2 0,2,2,2
+plan,L,white,gray,strings,20,6,11,35,1 0 0 3 0 1,3,3,0
+plan,L,white,tint,all_ok,19,6,17,30,2 3 3 0 2 1,5,1,0
+plan,L,white,tint,chars,441,32,56,47,2 17 5 0 -3 3,4,1,1
+plan,L,white,tint,shift,2,2,2,66,0 -2 0 0 2 0,1,4,1
+plan,L,white,tint,strings,21,5,17,29,2 3 4 0 2 1,5,1,0
+plan,R,gray,tint,all_ok,0,1,2,57,0 1 0 0 1 -1,2,3,1
+plan,R,gray,tint,chars,2371,219,164,126,8 -13 -29 -19 10 -12,2,0,4
+plan,R,gray,tint,shift,0,0,0,60,0 0 0 0 0 0,0,6,0
+plan,R,gray,tint,strings,122,64,49,125,4 0 -11 0 3 -11,2,2,2
+plan,R,white,gray,all_ok,0,4,1,55,-1 -2 0 0 -1 1,1,2,3
+plan,R,white,gray,chars,2422,175,168,115,-9 -2 8 -2 -1 -1,1,0,5
+plan,R,white,gray,shift,0,0,0,60,0 0 0 0 0 0,0,6,0
+plan,R,white,gray,strings,137,55,49,119,-8 -3 5 -3 -3 6,2,0,4
+plan,R,white,tint,all_ok,1,3,1,55,-1 -1 0 0 0 0,0,4,2
+plan,R,white,tint,chars,2366,231,169,114,-1 -15 -21 -21 9 -13,1,0,5
+plan,R,white,tint,shift,0,0,0,60,0 0 0 0 0 0,0,6,0
+plan,R,white,tint,strings,123,69,48,120,-4 -3 -6 -3 0 -5,0,1,5
+position,P,flip,move,all_ok,21,12,18,21,-4 1 1 3 1 4,5,0,1
+position,P,flip,move,chars,432,64,62,18,-30 10 -3 7 4 10,4,0,2
+position,P,flip,move,shift,0,0,4,68,4 0 0 0 0 0,1,5,0
+position,P,flip,move,strings,22,12,18,20,-4 2 0 3 1 4,4,1,1
+position,P,usual,flip,all_ok,22,11,11,28,4 -1 1 1 -2 -3,3,0,3
+position,P,usual,flip,chars,434,49,62,31,24 -2 5 -2 -4 -8,2,0,4
+position,P,usual,flip,shift,0,0,0,72,0 0 0 0 0 0,0,6,0
+position,P,usual,flip,strings,22,11,12,27,4 -1 2 1 -2 -3,3,0,3
+position,P,usual,move,all_ok,22,11,17,22,0 0 2 4 -1 1,3,2,1
+position,P,usual,move,chars,420,63,74,19,-6 8 2 5 0 2,4,1,1
+position,P,usual,move,shift,0,0,4,68,4 0 0 0 0 0,1,5,0
+position,P,usual,move,strings,23,10,17,22,0 1 2 4 -1 1,4,1,1
+validation,V,large,slot7,all_ok,28,14,15,15,0 -2 3 2 -2 0,2,2,2
+validation,V,large,slot7,chars,489,44,33,10,-1 0 -9 4 -5 0,1,2,3
+validation,V,large,slot7,shift,0,0,2,70,0 0 2 0 0 0,1,5,0
+validation,V,large,slot7,strings,30,15,13,14,0 -2 1 2 -2 -1,2,1,3
+validation,V,large,stripe7,all_ok,27,15,17,13,1 -2 4 2 -3 0,3,1,2
+validation,V,large,stripe7,chars,500,33,33,10,1 -3 2 4 -3 -1,3,0,3
+validation,V,large,stripe7,shift,0,0,0,72,0 0 0 0 0 0,0,6,0
+validation,V,large,stripe7,strings,30,15,14,13,1 -2 2 2 -3 -1,3,0,3
+validation,V,slot7,stripe7,all_ok,35,8,9,20,1 0 1 0 -1 0,2,3,1
+validation,V,slot7,stripe7,chars,497,25,36,18,2 -3 11 0 2 -1,3,1,2
+validation,V,slot7,stripe7,shift,0,2,0,70,0 0 -2 0 0 0,0,5,1
+validation,V,slot7,stripe7,strings,35,8,9,20,1 0 1 0 -1 0,2,3,1
