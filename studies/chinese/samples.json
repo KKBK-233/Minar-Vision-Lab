@@ -1,0 +1,218 @@
+[
+  [
+    {
+      "id": 1,
+      "source": "chinese",
+      "line": 11,
+      "type": "zh",
+      "body": "数据文件里一条记录就是一轮。费用按统一单价折算，不是实际扣费。"
+    },
+    {
+      "id": 2,
+      "source": "chinese",
+      "line": 9,
+      "type": "mixed",
+      "body": "数据文件：[第一套长任务，Opus 5.6](../../benchmarks/long-results-opus56.json)"
+    },
+    {
+      "id": 3,
+      "source": "chinese",
+      "line": 31,
+      "type": "zh",
+      "body": "从零写一个记账程序，在同一个会话里做完两类工作，共五段，交替进行："
+    },
+    {
+      "id": 4,
+      "source": "chinese",
+      "line": 66,
+      "type": "mixed",
+      "body": "| Minar 三项全改 | 14.38 / 14.17 / 14.14 | **14.23** | 83 | 1.74 | 5.44 | 0.223 | 1871 |"
+    },
+    {
+      "id": 5,
+      "source": "chinese",
+      "line": 53,
+      "type": "zh",
+      "body": "做完后由独立的测试程序打分，不靠模型自评，也不逐份人工改分。"
+    },
+    {
+      "id": 6,
+      "source": "code-2",
+      "line": 186,
+      "type": "mixed",
+      "body": "req.system_layers = vec![\"保留原文\\r\\n\".into(), \"\".into(), \"Check evidence.\".into()];"
+    },
+    {
+      "id": 7,
+      "source": "chinese",
+      "line": 125,
+      "type": "zh",
+      "body": "省下的主要是缓存读取：来回次数更少，也不用为压缩上下文额外请求模型。"
+    },
+    {
+      "id": 8,
+      "source": "chinese",
+      "line": 34,
+      "type": "mixed",
+      "body": "24 波历史结算事故，每波 16 份互不相同的账目记录，共 384 份、约 2.1 MB。"
+    },
+    {
+      "id": 9,
+      "source": "chinese",
+      "line": 101,
+      "type": "zh",
+      "body": "有张工单没写明版本列表的标题该不该放进局部模板，修正后两种写法都算对。"
+    },
+    {
+      "id": 10,
+      "source": "chinese",
+      "line": 54,
+      "type": "mixed",
+      "body": "- **重复 3 轮**：同一配置每轮也会差 $1–2，所以逐轮列出，不只挑最好的一次。"
+    }
+  ],
+  [
+    {
+      "id": 1,
+      "source": "chinese",
+      "line": 46,
+      "type": "zh",
+      "body": "有的在开头，有的在中途的工单或文档里，还有几条会被后来的工单改掉，避免偏向某一种记忆方式。"
+    },
+    {
+      "id": 2,
+      "source": "chinese",
+      "line": 45,
+      "type": "mixed",
+      "body": "- **分四项给分**：功能 0.30、修 bug 0.30、改需求后不破坏旧功能 0.15、记住长期约定 0.25。"
+    },
+    {
+      "id": 3,
+      "source": "chinese",
+      "line": 7,
+      "type": "zh",
+      "body": "这一页列出每一轮的结果、测试方法，以及差别从哪里来。"
+    },
+    {
+      "id": 4,
+      "source": "chinese",
+      "line": 25,
+      "type": "mixed",
+      "body": "| 短任务 30 题 | Terminal-Bench 2.0 选 10 题，SWE-bench Verified 选 20 题 | 终端操作、在真实开源项目里修 bug |"
+    },
+    {
+      "id": 5,
+      "source": "chinese",
+      "line": 100,
+      "type": "zh",
+      "body": "只要样式差一行，引用它的页面就全部判错。修正后只在样式文件本身扣一次。"
+    },
+    {
+      "id": 6,
+      "source": "code-2",
+      "line": 249,
+      "type": "mixed",
+      "body": "{\"text\":\"保留原文\\r\\n\\n\\nCheck evidence.\",\"type\":\"input_text\"}"
+    },
+    {
+      "id": 7,
+      "source": "chinese",
+      "line": 48,
+      "type": "zh",
+      "body": "试跑期间题目本身也修过，因此不公布试跑分数，只公布正式对照。"
+    },
+    {
+      "id": 8,
+      "source": "chinese",
+      "line": 86,
+      "type": "mixed",
+      "body": "- **新版对 Claude Code**：便宜约 13%，新版最贵的一轮也低于 Claude Code 最便宜的一轮。"
+    },
+    {
+      "id": 9,
+      "source": "chinese",
+      "line": 152,
+      "type": "zh",
+      "body": "两边错的地方大多相同，比如日期格式和清理缓存，更像是模型和题目本身的问题。"
+    },
+    {
+      "id": 10,
+      "source": "chinese",
+      "line": 93,
+      "type": "mixed",
+      "body": "2. **中途记账只写新增**：每轮新写的记账内容从约 51 KB 降到约 32 KB。这是按保存下来的记录推算的。"
+    }
+  ],
+  [
+    {
+      "id": 1,
+      "source": "chinese",
+      "line": 98,
+      "type": "zh",
+      "body": "九轮用的是各自保存下来的代码和同一套规则，没有为改分重跑模型。"
+    },
+    {
+      "id": 2,
+      "source": "chinese",
+      "line": 52,
+      "type": "mixed",
+      "body": "同一道题、同一个模型（Claude Opus 5.6 或 Sonnet 5.6，都是 medium）、256k 窗口"
+    },
+    {
+      "id": 3,
+      "source": "chinese",
+      "line": 42,
+      "type": "zh",
+      "body": "只用一套题调优，容易变成只对这套题有效，所以另做了一套形式不同的："
+    },
+    {
+      "id": 4,
+      "source": "chinese",
+      "line": 38,
+      "type": "mixed",
+      "body": "**评分** =（0.4 × 里程碑通过率 + 0.4 × 约束通过率）× 事故完成比例"
+    },
+    {
+      "id": 5,
+      "source": "chinese",
+      "line": 114,
+      "type": "zh",
+      "body": "规格里的“或”写作一个分号，模型误用成两个，相关的版本规则检查大多没过。"
+    },
+    {
+      "id": 6,
+      "source": "chinese",
+      "line": 64,
+      "type": "mixed",
+      "body": "| Minar 改动前 | 15.52 / 16.76 / 14.75 | **15.67** | 101 | 1.87 | 9.11 | 0.226 | 2078 |"
+    },
+    {
+      "id": 7,
+      "source": "chinese",
+      "line": 34,
+      "type": "zh",
+      "body": "要核对版本、撤销、补发和差额，交出正确结论才能进入下一波。"
+    },
+    {
+      "id": 8,
+      "source": "chinese",
+      "line": 44,
+      "type": "mixed",
+      "body": "改编自公开测试集**：[JSONPath](https://github.com/jsonpath-standard/jsonpath-compliance-test-suite)"
+    },
+    {
+      "id": 9,
+      "source": "chinese",
+      "line": 55,
+      "type": "zh",
+      "body": "这不是实际账单，也不等于订阅额度的消耗。"
+    },
+    {
+      "id": 10,
+      "source": "chinese",
+      "line": 36,
+      "type": "mixed",
+      "body": "材料总量远超 256k 的上下文窗口，一轮要换窗或压缩 8–11 次。"
+    }
+  ]
+]

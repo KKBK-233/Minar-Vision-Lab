@@ -1,0 +1,29 @@
+[
+  {
+    "page": 1,
+    "all": 297,
+    "all_numbered": 315,
+    "zh": 129,
+    "zh_numbered": 139,
+    "mixed": 168,
+    "mixed_numbered": 176
+  },
+  {
+    "page": 2,
+    "all": 324,
+    "all_numbered": 341,
+    "zh": 137,
+    "zh_numbered": 147,
+    "mixed": 187,
+    "mixed_numbered": 194
+  },
+  {
+    "page": 3,
+    "all": 284,
+    "all_numbered": 303,
+    "zh": 116,
+    "zh_numbered": 126,
+    "mixed": 168,
+    "mixed_numbered": 177
+  }
+]

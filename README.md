@@ -1,8 +1,18 @@
 # Minar Vision Lab
 
-[Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [六列隔离复测](studies/six-only/) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
+[汉字与混排](studies/chinese/) · [Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [六列隔离复测](studies/six-only/) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
 
 把文字排进更小的图片，能省多少输入，又会读错什么？这个独立实验受 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar) 启发。我们用合成随机串测字形和样式，用上游文档、代码和提交记录测整行转录，分开报告直接读图、索引回查和 token 估算。
+
+## 中文盲读与找行
+
+**9 px 字号、10 px 行距**在这批短页上达到 99.44% 的字符准确率。两轮中文叙述共 28/30 行全对，夹杂数字、路径、表格和代码的内容为 24/30。三页图片合计估算 220.8 token，去掉行号的正文为 905 token。约节省 75.6%，尚未实测账单。
+
+![9 px 中文和混合内容的首张原图](studies/chinese/pages/r1/1.png)
+
+缩至 8 px，字符准确率降到 96.38%。单独让模型找行再回查原文，8 px、9 px 和带行号文本均命中 12/12 个目标，7 px 只命中 8/12。两道没有答案的题各组都判断正确。每个条件仅检索一次。
+
+[原图、方法与限制](studies/chinese/) · [五档字号成绩](studies/chinese/summary.csv) · [逐行错字](studies/chinese/errors.csv) · [找行题与原答](studies/chinese/retrieval.json)
 
 ## Harness 混合记录
 
@@ -149,4 +159,4 @@ python viewer.py
 
 ## 结果能说明什么
 
-实验记录模型读图行为。实际服务端版本、输入预处理、视觉 token 用量和计费均未核实。结果不足以断定内部切块方式，也不能推算其他模型或自然语言的压缩收益。本页排版实验的字模来自 Cascadia Mono，[SIL OFL 字体许可](data/Cascadia-license.txt)仅适用于相关字体材料。
+实验记录模型读图行为。实际服务端版本、输入预处理、视觉 token 用量和计费均未核实。结果不足以断定内部切块方式，也不能推算其他模型或自然语言的压缩收益。中文试验使用 Noto Sans Mono CJK SC，英文字模试验使用 Cascadia Mono，[SIL OFL 字体许可](data/Cascadia-license.txt)仅适用于相关字体材料。
