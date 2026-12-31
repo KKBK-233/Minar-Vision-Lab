@@ -1,6 +1,6 @@
 # Minar Vision Lab
 
-[Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
+[Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [六列隔离复测](studies/six-only/) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
 
 把文字排进更小的图片，能省多少输入，又会读错什么？这个独立实验受 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar) 启发。我们用合成随机串测字形和样式，用上游文档、代码和提交记录测整行转录，分开报告直接读图、索引回查和 token 估算。
 
@@ -11,6 +11,12 @@
 5×9 黑字版抄对了 16/16 行 Rust 和 9/16 条完整提交。30 次字符编辑中，29 次落在 40 位提交 ID 上。保留原图，事后按页、行和时间戳从本地补 ID，完整行从 25/32 增至 31/32。另测实际隐藏 ID 的图片，补回后是 28/32。
 
 让模型只报位置、由程序取回原文，图片答对 13/14，带标记文本答对 14/14，包含两道无答案题。四页图片估算 259.2 token，等价文本 777 token。实际计费和回传开销未测，每个检索条件只测一轮。
+
+## 六列和七列混读会影响定位吗？
+
+在 18 张六列原图的右三列，历史混读答卷有 **54/162** 项疑似读到了左邻。只看六列的两批新读者按原题复读，分别为 **0/162、0/162**。两批重复同一组坐标。该结果提示跨图排版可能影响定位，读者和图序也有变化，尚不能单独归因于混读。
+
+[逐列统计与方法](studies/six-only/) · [用 Claude 复测](studies/six-only/RETEST.md) · [匿名原答](studies/six-only/answers/)
 
 ## 27 张同题图，抄对文字和判对颜色的结果不同
 

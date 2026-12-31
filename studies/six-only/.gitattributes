@@ -1,0 +1,8 @@
+# 原始输入和答卷参与逐字节摘要校验。
+*.csv -text whitespace=cr-at-eol
+*.png binary
+original/*.txt -text
+answers/*.txt -text
+guide.txt -text
+assignment.py -text
+plan.md -text
