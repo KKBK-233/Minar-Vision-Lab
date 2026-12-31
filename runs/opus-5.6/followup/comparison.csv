@@ -1,0 +1,13 @@
+stage,plan,metric,baseline,challenger,n,astra_correct,new_correct,astra_pct,new_pct,delta_pp,low_pp,high_pp,pages_won,pages_lost
+followup,dynamic,cell,Astra,claude-opus-5-6,864,772,580,89.352,67.13,-22.222,-26.852,-17.13,0,9
+followup,dynamic,line,Astra,claude-opus-5-6,144,87,23,60.417,15.972,-44.444,-54.167,-35.417,0,9
+followup,dynamic,word,Astra,claude-opus-5-6,72,21,51,29.167,70.833,41.667,29.167,54.167,9,0
+followup,dynamic,char,Astra,claude-opus-5-6,576,450,514,78.125,89.236,11.111,2.951,19.097,8,1
+followup,three,cell,Astra,claude-opus-5-6,864,637,568,73.727,65.741,-7.986,-13.889,-2.199,2,7
+followup,three,line,Astra,claude-opus-5-6,144,23,13,15.972,9.028,-6.944,-14.583,1.389,2,7
+followup,three,word,Astra,claude-opus-5-6,72,6,44,8.333,61.111,52.778,38.889,66.667,9,0
+followup,three,char,Astra,claude-opus-5-6,576,296,510,51.389,88.542,37.153,31.597,42.535,9,0
+followup,fit52,cell,Astra,claude-opus-5-6,864,768,551,88.889,63.773,-25.116,-31.597,-20.023,0,9
+followup,fit52,line,Astra,claude-opus-5-6,144,85,26,59.028,18.056,-40.972,-47.917,-34.028,0,9
+followup,fit52,word,Astra,claude-opus-5-6,72,20,44,27.778,61.111,33.333,23.611,43.056,9,0
+followup,fit52,char,Astra,claude-opus-5-6,576,430,498,74.653,86.458,11.806,4.861,18.056,8,1

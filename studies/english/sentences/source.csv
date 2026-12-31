@@ -1,0 +1,108 @@
+id,name,line,text
+1,commits-1,1,-Force recovers a server that no longer answers
+2,commits-1,3,remove the wait for a rebuild that no database needs
+3,commits-1,4,an acceptance start deletes what earlier starts left
+4,commits-1,5,a session can stop its subagents and tell them something
+5,commits-1,6,security of a computer with several users
+6,commits-1,7,browsers on this computer are signed in by themselves
+7,commits-1,8,forget the forwarder of versions that were never released
+8,commits-1,9,one way to run the gateway
+9,commits-1,10,"one name for the second model, a clearer sentence about other websites"
+10,commits-1,11,"why a server does not start, stored addresses, quoting JSON on Windows"
+11,commits-1,12,how to sign in when Minar does not open the page itself
+12,commits-1,13,do not send the host pieces of a message that it does not read
+13,commits-1,14,one name for the way of a request to its model
+14,commits-1,15,the backups of a tail strip do not stay for ever
+15,commits-1,16,an answer without content no longer undoes a tail strip
+16,commits-1,18,the tail strip in named steps
+17,commits-1,19,a revert is not refused because a subagent had a message waiting
+18,commits-1,20,"name one error code, one command and one script function that were missing"
+19,commits-1,22,"bridge protocol, window design and benchmark tools in Chinese"
+20,commits-1,23,one table of the operations
+21,commits-1,24,the scripted provider of the hot deployment tests finds its helper again
+22,commits-1,25,"calls about subagents have cards, with what became of a message"
+23,commits-1,27,"development overview, architecture, testing and releasing in Chinese"
+24,commits-1,29,"backups, deployment, recovery and storage in Chinese"
+25,commits-1,30,one SDK query and the change of the window in files of their own
+26,commits-1,31,configuration and command line in Chinese
+27,commits-1,32,drop the usage poll at the end of a turn
+28,commits-1,33,"index, channels, features and context in Chinese"
+29,commits-1,34,the turn of the CLI in a file of its own
+30,commits-1,35,the messages of Claude in a file of its own
+31,commits-1,36,the strip of the last thinking in a file of its own
+32,commits-1,37,getting started and tools in Chinese
+33,commits-1,38,what a running turn holds in one object
+34,commits-1,39,"README, security, contributing, changelog and platforms in Chinese"
+35,commits-1,40,the check finds bold text that shows its stars
+36,commits-1,41,the keep-alive of the prompt cache in a file of its own
+37,commits-1,42,the hold of a hot deployment in a file of its own
+38,commits-1,43,the usage of the account in a file of its own
+39,commits-1,44,reading the transcript in a file of its own
+40,commits-1,45,the end of the Claude process next to its start
+41,commits-1,46,a check that both languages fit each other and the repository
+42,commits-1,47,"list the commands in a table, and correct the data links of the results page"
+43,commits-1,48,how Claude is started in a file of its own
+44,commits-1,49,the states and the errors of a session in files of their own
+45,commits-1,50,a table of the tools of every channel
+46,commits-1,51,drop request fields and waiters that nobody uses
+47,commits-1,52,remove the pages that the new set replaces
+48,commits-1,53,drop a value that nothing writes from the flight recorder
+49,commits-1,54,delete the import of one person's provider keys
+50,commits-1,55,delete the mistake-note experiment
+51,commits-1,56,"index, README, security, contributing, code of conduct and changelog in English"
+52,commits-1,57,delete analysis scripts that nothing uses
+53,commits-1,58,delete recordings that no test reads
+54,commits-1,59,"run PowerShell in one way, and only on Windows"
+55,commits-1,60,"benchmark results in English, with the Chinese page beside them"
+56,commits-1,61,name the settings that move the handoff lines
+57,commits-1,62,check the architecture and the Claude bridge protocol again
+58,commits-1,63,a keeper is gone when another program has its number
+59,commits-1,65,end what the Claude CLI started on Linux and macOS
+60,commits-1,66,name a Node.js that is too old
+61,commits-1,67,the streaming test counts rows instead of seconds
+62,commits-1,68,the tests of the wire in files by topic
+63,commits-1,69,the integration tests are one program
+64,commits-1,70,the kind of a window has a name
+65,commits-1,71,one function that cuts a text and one for the day number of a date
+66,commits-1,72,"one failure result, one name of a tool, one age limit of commands"
+67,commits-1,73,the scheduler of all automations is not called makefun
+68,commits-1,74,one query per request for deleted providers and switched-off models
+69,commits-1,75,a tier and a thinking level know their own names
+70,commits-1,76,the page for a refused address says Minar
+71,commits-1,77,describe the CI jobs and the release workflow
+72,commits-1,78,"say where copies, saved keys and sign-ins are kept"
+73,commits-1,79,a model chosen for one turn gives advice
+74,commits-1,80,use ports that fetch accepts
+75,commits-1,81,stop the processes of a failed test
+76,commits-1,82,say what running subagents do at the quota limit
+77,commits-1,83,"check the pages about commands, channels and settings again"
+78,commits-1,85,"describe the installers, saved keys and services on every system"
+79,commits-1,86,start only a Claude CLI that was found outside the workspace
+80,commits-1,87,"the browser on Linux and macOS, and a browser without the account of the user"
+81,commits-1,88,the browser tool runs in the CI of Linux and macOS
+82,commits-1,89,"the tool server of the bridges by topic, exports and windows in steps"
+83,commits-1,90,wrap the English pages without breaking code spans
+84,commits-1,92,describe the usage details of a turn
+85,commits-1,93,"persistent services need no GNU timeout, and macOS has them"
+86,commits-1,94,an absolute path may name the workspace through a link
+87,commits-1,95,a command that a signal ended has an exit code
+88,commits-2,36,children that a hot switch handed over hear of the quota too
+89,commits-2,37,the quota in the status row of a phone
+90,commits-2,38,the quota stays in sight in the status row of a phone
+91,commits-2,40,"a tool call of a bridge in steps, with its database work off the shared threads"
+92,commits-2,43,the browser tool with a real browser on Linux and macOS
+93,commits-2,44,the numbers of a Buffer from one table
+94,commits-2,45,one builder for an answer without a result
+95,commits-2,46,no walk through the workspace for a command that only prints JSON
+96,commits-2,47,the tests of the AGY settings in their own file
+97,commits-2,48,one ChatGPT login in memory for all integration tests
+98,commits-2,50,the tools and the switch of a window in steps
+99,commits-2,51,the window of a model in files by topic
+100,commits-2,52,the browser on Linux and macOS
+101,commits-2,53,the browser profile follows the home of the instance
+102,commits-2,54,the backup check asks no tables that were never written
+103,commits-2,56,one check for a program that answers too late
+104,commits-2,57,the browser gets neither the account nor the extensions of the user
+105,commits-2,58,one statement less that writes the meta table by hand
+106,commits-2,59,the comments of the makefun export in English
+107,commits-2,60,a Claude transcript in steps

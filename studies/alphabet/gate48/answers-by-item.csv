@@ -1,0 +1,19 @@
+id,text,frozen,old,blank,key,key_minus_blank
+1,-Force recovers a server that no longer answers,2,0,3,1,-2
+4,a session can stop its subagents and tell them something,3,3,3,3,0
+9,"one name for the second model, a clearer sentence about other websites",3,3,1,2,1
+24,"backups, deployment, recovery and storage in Chinese",3,2,3,3,0
+30,the messages of Claude in a file of its own,2,3,2,2,0
+32,getting started and tools in Chinese,3,3,3,3,0
+48,drop a value that nothing writes from the flight recorder,3,1,3,2,-1
+50,delete the mistake-note experiment,3,2,3,3,0
+56,name the settings that move the handoff lines,0,1,3,3,0
+59,end what the Claude CLI started on Linux and macOS,1,0,3,3,0
+68,one query per request for deleted providers and switched-off models,3,3,3,3,0
+72,"say where copies, saved keys and sign-ins are kept",3,3,3,3,0
+85,"persistent services need no GNU timeout, and macOS has them",1,2,2,0,-2
+86,an absolute path may name the workspace through a link,3,3,3,2,-1
+89,the quota in the status row of a phone,3,3,3,2,-1
+90,the quota stays in sight in the status row of a phone,3,3,3,2,-1
+97,one ChatGPT login in memory for all integration tests,1,1,2,1,-1
+104,the browser gets neither the account nor the extensions of the user,3,3,3,3,0

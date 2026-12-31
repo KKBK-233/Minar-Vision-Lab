@@ -1,0 +1,217 @@
+group,reader,id,other_entry,exact,strict,wrapper,edits,truth,raw
+frozen,M1,1,,1,1,0,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+frozen,M1,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+frozen,M1,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+frozen,M1,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+frozen,M1,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+frozen,M1,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+frozen,M1,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+frozen,M1,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+frozen,M1,56,,0,0,0,3,name the settings that move the handoff lines,name the settings that move the handoff timer
+frozen,M1,59,,0,0,0,1,end what the Claude CLI started on Linux and macOS,and what the Claude CLI started on Linux and macOS
+frozen,M1,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+frozen,M1,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+frozen,M1,85,,0,0,0,2,"persistent services need no GNU timeout, and macOS has them","persistent services need no GUI timeout, and macOS has them"
+frozen,M1,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+frozen,M1,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+frozen,M1,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+frozen,M1,97,,1,1,0,0,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory for all integration tests
+frozen,M1,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+frozen,M2,1,,0,0,0,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+frozen,M2,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+frozen,M2,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+frozen,M2,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+frozen,M2,30,,0,0,0,1,the messages of Claude in a file of its own,the message of Claude in a file of its own
+frozen,M2,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+frozen,M2,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+frozen,M2,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+frozen,M2,56,,0,0,0,3,name the settings that move the handoff lines,name the settings that use the handoff lines
+frozen,M2,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+frozen,M2,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+frozen,M2,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+frozen,M2,85,,0,0,0,2,"persistent services need no GNU timeout, and macOS has them","persistent services need no GUI timeout, and macOS has them"
+frozen,M2,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+frozen,M2,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+frozen,M2,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+frozen,M2,97,,0,0,0,26,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory
+frozen,M2,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+frozen,M3,1,,1,0,1,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+frozen,M3,4,,1,0,1,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+frozen,M3,9,,1,0,1,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+frozen,M3,24,,1,0,1,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+frozen,M3,30,,1,0,1,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+frozen,M3,32,,1,0,1,0,getting started and tools in Chinese,getting started and tools in Chinese
+frozen,M3,48,,1,0,1,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+frozen,M3,50,,1,0,1,0,delete the mistake-note experiment,delete the mistake-note experiment
+frozen,M3,56,,0,0,1,7,name the settings that move the handoff lines,name the settings that move the handle
+frozen,M3,59,,0,0,1,1,end what the Claude CLI started on Linux and macOS,and what the Claude CLI started on Linux and macOS
+frozen,M3,68,,1,0,1,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+frozen,M3,72,,1,0,1,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+frozen,M3,85,,1,0,1,0,"persistent services need no GNU timeout, and macOS has them","persistent services need no GNU timeout, and macOS has them"
+frozen,M3,86,,1,0,1,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+frozen,M3,89,,1,0,1,0,the quota in the status row of a phone,the quota in the status row of a phone
+frozen,M3,90,,1,0,1,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+frozen,M3,97,,0,0,1,26,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory
+frozen,M3,104,,1,0,1,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+old,a1,1,,0,0,0,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+old,a1,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+old,a1,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+old,a1,24,22,0,0,0,47,"backups, deployment, recovery and storage in Chinese","calls about subagents have cards, with what became of a message"
+old,a1,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+old,a1,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+old,a1,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+old,a1,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+old,a1,56,,0,0,0,1,name the settings that move the handoff lines,name the settings that move the handoff links
+old,a1,59,,0,0,0,1,end what the Claude CLI started on Linux and macOS,and what the Claude CLI started on Linux and macOS
+old,a1,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+old,a1,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+old,a1,85,,1,1,0,0,"persistent services need no GNU timeout, and macOS has them","persistent services need no GNU timeout, and macOS has them"
+old,a1,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+old,a1,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+old,a1,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+old,a1,97,,1,1,0,0,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory for all integration tests
+old,a1,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+old,b2,1,,0,0,0,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+old,b2,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+old,b2,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+old,b2,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+old,b2,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+old,b2,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+old,b2,48,,0,0,0,43,drop a value that nothing writes from the flight recorder,most of the tools of every channel
+old,b2,50,47,0,0,0,28,delete the mistake-note experiment,remove the pages that the new set replaces
+old,b2,56,,0,0,0,4,name the settings that move the handoff lines,name the settings that move the handoff tests
+old,b2,59,,0,0,0,1,end what the Claude CLI started on Linux and macOS,and what the Claude CLI started on Linux and macOS
+old,b2,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+old,b2,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+old,b2,85,,1,1,0,0,"persistent services need no GNU timeout, and macOS has them","persistent services need no GNU timeout, and macOS has them"
+old,b2,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+old,b2,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+old,b2,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+old,b2,97,,0,0,0,1,one ChatGPT login in memory for all integration tests,one ChatGPT Login in memory for all integration tests
+old,b2,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+old,c3,1,,0,0,0,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+old,c3,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+old,c3,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+old,c3,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+old,c3,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+old,c3,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+old,c3,48,44,0,0,0,48,drop a value that nothing writes from the flight recorder,the states and the errors of a session in files of their own
+old,c3,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+old,c3,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+old,c3,59,,0,0,0,1,end what the Claude CLI started on Linux and macOS,and what the Claude CLI started on Linux and macOS
+old,c3,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+old,c3,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+old,c3,85,,0,0,0,2,"persistent services need no GNU timeout, and macOS has them","persistent services need no GUI timeout, and macOS has them"
+old,c3,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+old,c3,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+old,c3,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+old,c3,97,,0,0,0,26,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory
+old,c3,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+blank,a2,1,,1,1,0,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+blank,a2,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+blank,a2,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+blank,a2,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+blank,a2,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+blank,a2,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+blank,a2,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+blank,a2,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+blank,a2,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+blank,a2,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+blank,a2,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+blank,a2,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+blank,a2,85,,1,1,0,0,"persistent services need no GNU timeout, and macOS has them","persistent services need no GNU timeout, and macOS has them"
+blank,a2,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+blank,a2,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+blank,a2,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+blank,a2,97,,1,1,0,0,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory for all integration tests
+blank,a2,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+blank,b3,1,,1,1,0,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+blank,b3,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+blank,b3,9,,0,0,0,1,"one name for the second model, a clearer sentence about other websites","one name for the second model, a cleaner sentence about other websites"
+blank,b3,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+blank,b3,30,34,0,0,0,52,the messages of Claude in a file of its own,"README, security, contributing, changelog and platforms in Chinese"
+blank,b3,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+blank,b3,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+blank,b3,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+blank,b3,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+blank,b3,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+blank,b3,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+blank,b3,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+blank,b3,85,,0,0,0,3,"persistent services need no GNU timeout, and macOS has them","persistent services need no cmd timeout, and macOS has them"
+blank,b3,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+blank,b3,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+blank,b3,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+blank,b3,97,,1,1,0,0,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory for all integration tests
+blank,b3,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+blank,c1,1,,1,1,0,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+blank,c1,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+blank,c1,9,,0,0,0,66,"one name for the second model, a clearer sentence about other websites",none
+blank,c1,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+blank,c1,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+blank,c1,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+blank,c1,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+blank,c1,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+blank,c1,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+blank,c1,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+blank,c1,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+blank,c1,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+blank,c1,85,,1,1,0,0,"persistent services need no GNU timeout, and macOS has them","persistent services need no GNU timeout, and macOS has them"
+blank,c1,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+blank,c1,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+blank,c1,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+blank,c1,97,,0,0,0,7,one ChatGPT login in memory for all integration tests,one function login in memory for all integration tests
+blank,c1,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+key,a3,1,,0,0,0,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+key,a3,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+key,a3,9,,1,1,0,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+key,a3,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+key,a3,30,34,0,0,0,52,the messages of Claude in a file of its own,"README, security, contributing, changelog and platforms in Chinese"
+key,a3,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+key,a3,48,,0,0,0,25,drop a value that nothing writes from the flight recorder,drop a value that nothing writes
+key,a3,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+key,a3,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+key,a3,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+key,a3,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+key,a3,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+key,a3,85,,0,0,0,14,"persistent services need no GNU timeout, and macOS has them","services need no cmd timeout, and macOS has them"
+key,a3,86,,1,1,0,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+key,a3,89,,1,1,0,0,the quota in the status row of a phone,the quota in the status row of a phone
+key,a3,90,,1,1,0,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+key,a3,97,,0,0,0,12,one ChatGPT login in memory for all integration tests,compaction logs in memory for all integration tests
+key,a3,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+key,b1,1,,0,0,1,1,-Force recovers a server that no longer answers,Force recovers a server that no longer answers
+key,b1,4,,1,0,1,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+key,b1,9,,1,0,1,0,"one name for the second model, a clearer sentence about other websites","one name for the second model, a clearer sentence about other websites"
+key,b1,24,,1,0,1,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+key,b1,30,,1,0,1,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+key,b1,32,,1,0,1,0,getting started and tools in Chinese,getting started and tools in Chinese
+key,b1,48,,1,0,1,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+key,b1,50,,1,0,1,0,delete the mistake-note experiment,delete the mistake-note experiment
+key,b1,56,,1,0,1,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+key,b1,59,,1,0,1,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+key,b1,68,,1,0,1,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+key,b1,72,,1,0,1,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+key,b1,85,,0,0,1,3,"persistent services need no GNU timeout, and macOS has them","persistent services need no cmd timeout, and macOS has them"
+key,b1,86,,1,0,1,0,an absolute path may name the workspace through a link,an absolute path may name the workspace through a link
+key,b1,89,,1,0,1,0,the quota in the status row of a phone,the quota in the status row of a phone
+key,b1,90,,1,0,1,0,the quota stays in sight in the status row of a phone,the quota stays in sight in the status row of a phone
+key,b1,97,,1,0,1,0,one ChatGPT login in memory for all integration tests,one ChatGPT login in memory for all integration tests
+key,b1,104,,1,0,1,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user
+key,c2,1,,1,1,0,0,-Force recovers a server that no longer answers,-Force recovers a server that no longer answers
+key,c2,4,,1,1,0,0,a session can stop its subagents and tell them something,a session can stop its subagents and tell them something
+key,c2,9,,0,0,0,1,"one name for the second model, a clearer sentence about other websites","one name for the second model, a cleaner sentence about other websites"
+key,c2,24,,1,1,0,0,"backups, deployment, recovery and storage in Chinese","backups, deployment, recovery and storage in Chinese"
+key,c2,30,,1,1,0,0,the messages of Claude in a file of its own,the messages of Claude in a file of its own
+key,c2,32,,1,1,0,0,getting started and tools in Chinese,getting started and tools in Chinese
+key,c2,48,,1,1,0,0,drop a value that nothing writes from the flight recorder,drop a value that nothing writes from the flight recorder
+key,c2,50,,1,1,0,0,delete the mistake-note experiment,delete the mistake-note experiment
+key,c2,56,,1,1,0,0,name the settings that move the handoff lines,name the settings that move the handoff lines
+key,c2,59,,1,1,0,0,end what the Claude CLI started on Linux and macOS,end what the Claude CLI started on Linux and macOS
+key,c2,68,,1,1,0,0,one query per request for deleted providers and switched-off models,one query per request for deleted providers and switched-off models
+key,c2,72,,1,1,0,0,"say where copies, saved keys and sign-ins are kept","say where copies, saved keys and sign-ins are kept"
+key,c2,85,83,0,0,0,47,"persistent services need no GNU timeout, and macOS has them",wrap the English pages without breaking code spans
+key,c2,86,84,0,0,0,39,an absolute path may name the workspace through a link,describe the usage details of a turn
+key,c2,89,,0,0,0,34,the quota in the status row of a phone,a command that a signal ended has no exit code
+key,c2,90,88,0,0,0,45,the quota stays in sight in the status row of a phone,children that a hot switch handed over hear of the quota too
+key,c2,97,,0,0,0,10,one ChatGPT login in memory for all integration tests,the login in memory for all integration tests
+key,c2,104,,1,1,0,0,the browser gets neither the account nor the extensions of the user,the browser gets neither the account nor the extensions of the user

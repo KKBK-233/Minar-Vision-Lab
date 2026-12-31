@@ -1,10 +1,35 @@
 # Minar Vision Lab
 
-**Astra 实验记录** · [历次结果与复算入口](previous/README.md) · [Opus 复测指南](OPUS.md) · [最新两轮答卷](data/answers/)
+[Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
 
-本仓库现有的模型读图成绩来自 **Astra** 会话。名称按实验时的会话标注，未独立核验具体服务端版本或各子智能体的后端。程序还原像素、索引回查与预算估算单列。**Opus 尚未复测**，现在没有跨模型排名。
+把文字排进更小的图片，能省多少输入，又会读错什么？这个独立实验受 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar) 启发。我们用合成随机串测字形和样式，用上游英文材料测整行转录，分开报告直接读图、索引回查和 token 估算。
 
-在同一张图里放更多文字，模型还能读对多少？我们从字形粘连、双层叠色和偏移开始，又测试了底纹、倾角、索引、行距、画布及白边。下方两轮只用单层合成样本。灵感来自 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar)。这是独立实验，未使用上游题库。
+## 27 张同题图，抄对文字和判对颜色的结果不同
+
+9 份内容各排成 3 版。**Opus 5.6 在每张图上都比 Astra 多抄对了八位串。Astra 对黑色和紫色的区分更准，两组的倾角判断仅差 4 格。** 下表只统计 F1–F3 的共同题，27 张图共享 9 份来源。
+
+| 任务 | Opus 5.6 | Astra |
+|---|---:|---:|
+| 八位整串全对 | 139/216（64.4%） | 47/216（21.8%） |
+| 逐字符抄对 | 1,522/1,728（88.1%） | 1,176/1,728（68.1%） |
+| 黑色或紫色 | 1,863/2,592（71.9%） | 2,384/2,592（92.0%） |
+| 直立或右倾 | 2,345/2,592（90.5%） | 2,349/2,592（90.6%） |
+
+在 672 个黑色右倾格中，Opus 有 418 格读成紫色右倾，Astra 为 52 格。保持 52 行并按 Astra 的历史位置曲线调整行距后，Astra 的整串成绩从 6/72 升至 20/72，Opus 两版均为 44/72。两组的输入方式不同，这批结果不足以判断模型内部如何处理图片。
+
+[两组原答与复算命令](runs/opus-5.6/) · [各版差值与区间](runs/opus-5.6/followup/comparison.csv) · [四态混淆矩阵](runs/opus-5.6/followup/style-confusion.csv)
+
+## Astra 单层实验
+
+| 问题 | 观察 |
+|---|---|
+| [英文能压到多小？](studies/english/) | 5×11 排下 107 条英文短句，三份整页答卷共抄对 319/321 条，整页全对 2/3。排除选版题后为 265/267。无编号纯文本为 1,191 token，图片按实验公式估算为 475.2，未核实实际计费。 |
+| [4×8 加字母表有帮助吗？](studies/alphabet/) | 同尺寸、正文同位置的第一轮，顶部留白 49/54，顶部字母表 41/54。第二轮两端留白 47/54，底部字母表 46/54。两轮画布高度不同，应在各轮内比较。 |
+| [16、32 px 能预测错读位置吗？](studies/period/) | 在 72 张历史画布图中，16 + 32 px 对留出页的均方误差较页均值基线降低 4.11%，14 + 28 px 增加 0.32%。按来源页合并，前者在 21/24 页误差更低。Opus 尚未做这组周期题。 |
+
+## Astra 排版基线
+
+以下两轮均为单层合成样本。主试验 R1–R6 共 72 张，追加试验 F1–F3 共 27 张。上面的 Opus 对照只覆盖追加试验。周期分析使用另一批 A、B 画布图。
 
 [下载离线复核页](https://github.com/KKBK-233/Minar-Vision-Lab/raw/refs/heads/main/tools/Minar-review.html) · [实验方法](METHODS.md) · [原始答卷](data/answers/) · [盲测说明](BLIND.md) · [画布与白边](previous/canvas/)
 
@@ -96,7 +121,7 @@ python viewer.py
 
 ## 历次试验
 
-[完整实验索引](previous/README.md) 包含每轮题型、结果、原始记录和复算范围。早期三层试读只有当时的汇总，单独标明。
+[早期实验索引](previous/README.md) 包含每轮题型、结果、原始记录和复算范围。早期三层试读只有当时的汇总，单独标明。
 
 - [初次试读与字母表](previous/vision-test/) · [叠色与三层](previous/pilots/) · [18 色初筛](previous/palette/) · [字号与颜色](previous/size-color/)
 - [双层去黑色](previous/two-inks/) · [C 组混色、偏移与连续行](previous/c-study/RESULTS.md) · [错字表](previous/c-study/mistakes.csv)
@@ -110,4 +135,4 @@ python viewer.py
 
 ## 结果能说明什么
 
-实验记录模型读图行为。实际服务端版本、输入预处理、视觉 token 用量和计费均未核实。结果不足以断定内部切块方式，也不能推算其他模型或自然语言的压缩收益。字模来自 Cascadia Mono，[SIL OFL 字体许可](data/Cascadia-license.txt)仅适用于相关字体材料。
+实验记录模型读图行为。实际服务端版本、输入预处理、视觉 token 用量和计费均未核实。结果不足以断定内部切块方式，也不能推算其他模型或自然语言的压缩收益。本页排版实验的字模来自 Cascadia Mono，[SIL OFL 字体许可](data/Cascadia-license.txt)仅适用于相关字体材料。

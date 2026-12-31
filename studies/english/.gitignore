@@ -1,0 +1,8 @@
+/build/
+/blind/
+/out/
+__pycache__/
+/detail.csv
+/sentences/*.png
+/sentences/*detail.csv
+/sentences/sizes.csv

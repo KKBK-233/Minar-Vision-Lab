@@ -1,0 +1,4 @@
+plan,rows,fields,conflicts,cell,cell_total,cell_pct,line,line_total,line_pct,word,word_total,word_pct,char,char_total,char_pct,extra,extra_total,extra_pct
+dynamic,50,300,0,580,864,67.13,23,144,15.972,51,72,70.833,514,576,89.236,82,108,75.926
+three,52,312,0,568,864,65.741,13,144,9.028,44,72,61.111,510,576,88.542,66,108,61.111
+fit52,52,312,0,551,864,63.773,26,144,18.056,44,72,61.111,498,576,86.458,74,108,68.519

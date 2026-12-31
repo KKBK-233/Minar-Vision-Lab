@@ -1,0 +1,79 @@
+{
+  "gate48": {
+    "frozen": {
+      "readers": [
+        "M1",
+        "M2",
+        "M3"
+      ],
+      "image": "old"
+    },
+    "old": {
+      "readers": [
+        "a1",
+        "b2",
+        "c3"
+      ],
+      "image": "old",
+      "size": [
+        844,
+        272
+      ],
+      "rgb_sha256": "fb771c4b00ccd152248761c66a970abd3d2d0819660ff153cdea0e0cd0408670"
+    },
+    "blank": {
+      "readers": [
+        "a2",
+        "b3",
+        "c1"
+      ],
+      "image": "blank",
+      "size": [
+        844,
+        288
+      ],
+      "rgb_sha256": "dd3e74b9ac3d69594c3fbe8286003f9be6caee8eb4ef90be6b3bb0d6478f5109"
+    },
+    "key": {
+      "readers": [
+        "a3",
+        "b1",
+        "c2"
+      ],
+      "image": "key",
+      "size": [
+        844,
+        288
+      ],
+      "rgb_sha256": "6cb1eadef75ae952f2f3325bc01f119e1b542b4311d1939e38283ccef694f783"
+    }
+  },
+  "footer48": {
+    "blank": {
+      "readers": [
+        "r17",
+        "r39",
+        "r46"
+      ],
+      "image": "blank",
+      "size": [
+        844,
+        304
+      ],
+      "rgb_sha256": "281fe1d6e56349a46e80180c1bd07dbb1002b2536cb1cf951153103faddc5ebd"
+    },
+    "footer": {
+      "readers": [
+        "r62",
+        "r85",
+        "r28"
+      ],
+      "image": "footer",
+      "size": [
+        844,
+        304
+      ],
+      "rgb_sha256": "c942a61a7c6db7d36a0925de0f4e9ea45eda17e508b529f0778dcb3f836cb116"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+Task 1: 1-0.png
+Every entry starts with a purple number and a bar and ends with a grey ¶. There may be multiple entries in one row. Copy the following entries exactly as printed, excluding the numbers, bars and ¶ marks. Preserve case, spaces and punctuation. Return a single JSON object mapping each requested number to its text. Do not use any tool. Requested entries: 1, 4, 9, 24, 30, 32, 48, 50, 56, 59, 68, 72, 85, 86, 89, 90, 97, 104.

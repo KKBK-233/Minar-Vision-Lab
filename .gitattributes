@@ -1,3 +1,12 @@
 # csv.DictWriter uses RFC-style CRLF. Preserve those bytes across checkouts.
 *.csv -text whitespace=cr-at-eol
 *.png binary
+
+# Keep blind responses and frozen inputs byte-identical.
+runs/opus-5.6/answers/*.ans -text
+studies/alphabet/answers/*.jsonl -text
+studies/alphabet/frozen/* -text
+studies/alphabet/design.json -text
+# These two original OFL files have the same bytes as data/Cascadia-license.txt.
+studies/alphabet/licenses/Cascadia-OFL.txt -text whitespace=-blank-at-eol,-blank-at-eof
+studies/english/fonts/Cascadia-license.txt -text whitespace=-blank-at-eol,-blank-at-eof

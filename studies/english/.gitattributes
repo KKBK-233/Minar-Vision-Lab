@@ -1,0 +1,7 @@
+# Preserve source blobs, raw answers and reference file line endings.
+source/* -text
+answers/* -text
+*.csv -text
+*.json -text
+sentences/selected.txt -text
+*.sh text eol=lf

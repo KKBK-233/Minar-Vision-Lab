@@ -1,0 +1,112 @@
+{
+  "source/code-1.page0.png": [
+    1568,
+    694,
+    "5826bd4ce22756d4f08699700c9600198621c4d48271bf4c08cd6a0498237779"
+  ],
+  "source/commits-1.page0.png": [
+    1568,
+    722,
+    "0cf41276a86b8bc01afd03b1d1b78ff3683036556c1af65e15c092e30dc1a59e"
+  ],
+  "source/commits-1.page1.png": [
+    1568,
+    106,
+    "ce5eeadb98a7b4e931c83e104419eb04bbd9a226be5c82bd2caa12dbf294f861"
+  ],
+  "source/commits-2.page0.png": [
+    1568,
+    512,
+    "9694e3e0e2cc00c641e0698f21560e7f9e1ea038d08543b1aac6681f1bbc5a01"
+  ],
+  "out/B/code-1.page0.png": [
+    1248,
+    532,
+    "69a2ac9c9d026a200fdcceb4ab2133e643cea8955cef6e209898cb0212d5ddf2"
+  ],
+  "out/B/commits-1.page0.png": [
+    1248,
+    601,
+    "07340e0be811b6230d5543d1468ce2e160d820587a2356e123f8a07e04b46d71"
+  ],
+  "out/B/commits-2.page0.png": [
+    1248,
+    377,
+    "67707b3925f46f2154592a96affe37451fb6904129d059670164f3c1aef9e4ea"
+  ],
+  "out/C/code-1.page0.png": [
+    1376,
+    626,
+    "f0e24728f6f9c177b75c6ca2f0aeacb64d4e17666aad02cbca044249b4dfa277"
+  ],
+  "out/C/commits-1.page0.png": [
+    960,
+    704,
+    "af04ba2b403900c50d21a341893c7d2412983e544ab62b17b2200a6358f46db1"
+  ],
+  "out/C/commits-1.page1.png": [
+    1024,
+    634,
+    "312e25daac3fef1b47fa3e80c23d489838ff272b4b508da902fa3a49d3e87e1e"
+  ],
+  "out/C/commits-2.page0.png": [
+    1056,
+    704,
+    "4741ac3e1947ea5be76c319be16ffc7dad2b8d4e65f9484e49c73f1cb7205661"
+  ],
+  "out/C/commits-2.page1.png": [
+    928,
+    158,
+    "e320c6cba7a92ee7850be43fadde8d8ba2fc298cb4965c8b04c0be2cd7f34c95"
+  ],
+  "out/D/code-1.page0.png": [
+    1536,
+    494,
+    "f70c5bc45bf99542e171211be5f9dbf3d428e535fa8715b42afef35aad76c133"
+  ],
+  "out/D/commits-1.page0.png": [
+    928,
+    679,
+    "1f47f033ed5076bfca2d068f4a42d8ea4247650aa14841ec21fbba9d79a7fe6c"
+  ],
+  "out/D/commits-1.page1.png": [
+    960,
+    474,
+    "38a9f00d35d8dea76d4ad76143bdcf9897153416034896a883f09ded946d553f"
+  ],
+  "out/D/commits-2.page0.png": [
+    992,
+    678,
+    "3fef5f126f4449b595a89869ba9adfbb555496bc63769b6e4d5c5cbc695ba1ab"
+  ],
+  "out/D/commits-2.page1.png": [
+    896,
+    66,
+    "4a70d45962363e2a84a34b7687d328cf0d5efae6147de081b4b117bdb936358b"
+  ],
+  "out/E/code-1.page0.png": [
+    1536,
+    494,
+    "f70c5bc45bf99542e171211be5f9dbf3d428e535fa8715b42afef35aad76c133"
+  ],
+  "out/E/commits-1.page0.png": [
+    640,
+    679,
+    "b473ddb77774e16f9eac2e46dab407bc6610c5ce4a924cd2a2785a98ec841eca"
+  ],
+  "out/E/commits-1.page1.png": [
+    672,
+    474,
+    "387642f1dfde50ab0567919b46fa0bd3cffab046d5cd7002e29b1ddeadc3d916"
+  ],
+  "out/E/commits-2.page0.png": [
+    704,
+    678,
+    "41e9e306fb9a5e859e71f68a8350c4698f6addeadcf58223348f35a298cbc28d"
+  ],
+  "out/E/commits-2.page1.png": [
+    608,
+    66,
+    "76a9bdab7548c9301979ef62b1511c2dcface638513e44edd47123e6101504e1"
+  ]
+}
