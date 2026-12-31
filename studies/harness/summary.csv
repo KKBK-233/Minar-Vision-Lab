@@ -1,0 +1,5 @@
+arm,chars,edits,char_accuracy_pct,exact,code,commit,id_ok,timestamp,subject,code_punct,hash_edits,hash01_edits,retries,est,raw_saving_pct,page_exact
+A,2816,30,98.935,25,16,9,9,15,16,16,29,6,0,324.0,69.08,6/6/7/6
+B,2816,58,97.94,21,14,7,7,14,16,14,33,8,0,324.0,69.08,5/5/6/5
+C,2816,17,99.396,23,15,8,9,16,14,15,14,5,0,432.0,58.78,7/5/5/6
+D,2160,12,99.444,28,16,12,12,12,14,16,,,4,259.2,75.27,7/7/6/8

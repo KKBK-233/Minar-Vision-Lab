@@ -1,0 +1,911 @@
+{
+  "upstream": "4ae975a7e725f1ef3111b12cf876aea3b15307e8",
+  "source_blobs": {
+    "code-1.txt": "0eb7942859ecea081e0a41e507064793a4e4c535",
+    "commits-1.txt": "6878e4e29d66b9dfa4f3915d8b4c6bc18a000d79",
+    "commits-2.txt": "d20a711c07eb92ee4800ccef028d3e44d10dac36"
+  },
+  "truth": [
+    [
+      {
+        "name": "commits-1",
+        "n": 2,
+        "id": 1,
+        "kind": "commit",
+        "text": "3574c638511125c09b22afdd0772446d753cad3a 1798183573 refactor(deploy): move the functions of deploy.ps1 to scripts/deploy/lib"
+      },
+      {
+        "name": "code-1",
+        "n": 18,
+        "id": 2,
+        "kind": "code",
+        "text": "call_id: CallId::new(\"missing_call_999\"),",
+        "original": "            call_id: CallId::new(\"missing_call_999\"),"
+      },
+      {
+        "name": "commits-1",
+        "n": 84,
+        "id": 3,
+        "kind": "commit",
+        "text": "fe5fd7e4baf2a64771d5ed93a3b3adcf4de8be7f 1798178867 Merge v1/merge into v1/bridges-js"
+      },
+      {
+        "name": "code-1",
+        "n": 45,
+        "id": 4,
+        "kind": "code",
+        "text": "content: \"{\\\"val\\\":1}\".to_owned(),",
+        "original": "            content: \"{\\\"val\\\":1}\".to_owned(),"
+      },
+      {
+        "name": "commits-1",
+        "n": 28,
+        "id": 5,
+        "kind": "commit",
+        "text": "8730eabb37c91ce265b2339cbe000c0048ee2850 1798181990 refactor(bridge): the checks of send_turn in a file of their own"
+      },
+      {
+        "name": "code-1",
+        "n": 96,
+        "id": 6,
+        "kind": "code",
+        "text": "while let Some(ev) = next_event(&mut model_stream).await {",
+        "original": "    while let Some(ev) = next_event(&mut model_stream).await {"
+      },
+      {
+        "name": "commits-2",
+        "n": 37,
+        "id": 7,
+        "kind": "commit",
+        "text": "269238d389388c2561d3306588f0e58225e232eb 1798177817 Merge v1/merge into v1/ports: the quota in the status row of a phone"
+      },
+      {
+        "name": "code-1",
+        "n": 208,
+        "id": 8,
+        "kind": "code",
+        "text": "\"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },",
+        "original": "                    \"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },"
+      }
+    ],
+    [
+      {
+        "name": "commits-1",
+        "n": 21,
+        "id": 1,
+        "kind": "commit",
+        "text": "5c447eda77cac2c7802f389d6fa970d7b3aa26f2 1798182372 refactor(bridge): cut jsonl_strip.mjs into tail-strip/"
+      },
+      {
+        "name": "code-1",
+        "n": 7,
+        "id": 2,
+        "kind": "code",
+        "text": "assert!(cid1.as_str().starts_with(\"gemini_call_\"));",
+        "original": "    assert!(cid1.as_str().starts_with(\"gemini_call_\"));"
+      },
+      {
+        "name": "commits-1",
+        "n": 87,
+        "id": 3,
+        "kind": "commit",
+        "text": "ba453b6109187af7b5616a5e316bcb6479c6ca42 1798178713 Merge v1/tools: the browser on Linux and macOS, and a browser without the account of the user"
+      },
+      {
+        "name": "code-1",
+        "n": 33,
+        "id": 4,
+        "kind": "code",
+        "text": "input: json!({ \"n\": 1 }),",
+        "original": "            input: json!({ \"n\": 1 }),"
+      },
+      {
+        "name": "commits-1",
+        "n": 64,
+        "id": 5,
+        "kind": "commit",
+        "text": "805a730a453f9b1ef00eab841928dec5f30e1710 1798179692 Merge v1/merge into v1/server-b"
+      },
+      {
+        "name": "code-1",
+        "n": 122,
+        "id": 6,
+        "kind": "code",
+        "text": "let call = || json!({ \"functionCall\": { \"name\": \"f\" } });",
+        "original": "    let call = || json!({ \"functionCall\": { \"name\": \"f\" } });"
+      },
+      {
+        "name": "commits-2",
+        "n": 41,
+        "id": 7,
+        "kind": "commit",
+        "text": "8260f95b033b1d23a983fbb8a88603b9ff480e43 1798177264 refactor(server): bridge_mcp in files by topic"
+      },
+      {
+        "name": "code-1",
+        "n": 262,
+        "id": 8,
+        "kind": "code",
+        "text": "vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],",
+        "original": "        vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+      }
+    ],
+    [
+      {
+        "name": "commits-1",
+        "n": 5,
+        "id": 1,
+        "kind": "commit",
+        "text": "97212bf9b1d61c7f421ad98a15c7ac271c648d4a 1798183188 Merge v1/merge: a session can stop its subagents and tell them something"
+      },
+      {
+        "name": "code-1",
+        "n": 6,
+        "id": 2,
+        "kind": "code",
+        "text": "let (cid2, _native2) = collect_once().await;",
+        "original": "    let (cid2, _native2) = collect_once().await;"
+      },
+      {
+        "name": "commits-1",
+        "n": 88,
+        "id": 3,
+        "kind": "commit",
+        "text": "dac7eaa001c38eb04af50d850583ece2dbb1bc62 1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS"
+      },
+      {
+        "name": "code-1",
+        "n": 76,
+        "id": 4,
+        "kind": "code",
+        "text": "assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));",
+        "original": "    assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));"
+      },
+      {
+        "name": "commits-1",
+        "n": 66,
+        "id": 5,
+        "kind": "commit",
+        "text": "80f0636ed421c6602ddd587852706279fc4bd256 1798179688 feat(bridge): name a Node.js that is too old"
+      },
+      {
+        "name": "code-1",
+        "n": 82,
+        "id": 6,
+        "kind": "code",
+        "text": "\"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+        "original": "            \"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\","
+      },
+      {
+        "name": "commits-2",
+        "n": 49,
+        "id": 7,
+        "kind": "commit",
+        "text": "a89cd0124cf98d6f774674848c9b49112ef2e102 1798176481 refactor(tools): the tests of model_view and apply_patch in files of their own"
+      },
+      {
+        "name": "code-1",
+        "n": 228,
+        "id": 8,
+        "kind": "code",
+        "text": "content: r#\"{\"ok\":true}\"#.into(),",
+        "original": "            content: r#\"{\"ok\":true}\"#.into(),"
+      }
+    ],
+    [
+      {
+        "name": "commits-1",
+        "n": 14,
+        "id": 1,
+        "kind": "commit",
+        "text": "5412cb68946ee92cdf07b8aa1e6b9dc8f0bc1dc2 1798183006 Merge v1/parity-server: one name for the way of a request to its model"
+      },
+      {
+        "name": "code-1",
+        "n": 25,
+        "id": 2,
+        "kind": "code",
+        "text": "let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());",
+        "original": "    let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());"
+      },
+      {
+        "name": "commits-1",
+        "n": 89,
+        "id": 3,
+        "kind": "commit",
+        "text": "48cb3f560a4f8a4152b856541ffc57dadfd8f949 1798178654 Merge v1/server-b: the tool server of the bridges by topic, exports and windows in steps"
+      },
+      {
+        "name": "code-1",
+        "n": 69,
+        "id": 4,
+        "kind": "code",
+        "text": "let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];",
+        "original": "    let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];"
+      },
+      {
+        "name": "commits-1",
+        "n": 91,
+        "id": 5,
+        "kind": "commit",
+        "text": "1cfd74f43dd4c81506eb6b9b5473fd5fe6dd2ce6 1798178598 Merge v1/merge into v1/docs"
+      },
+      {
+        "name": "code-1",
+        "n": 139,
+        "id": 6,
+        "kind": "code",
+        "text": "assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));",
+        "original": "        assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));"
+      },
+      {
+        "name": "commits-2",
+        "n": 55,
+        "id": 7,
+        "kind": "commit",
+        "text": "3232badde3f57de9a1c0f017049063ac22ca3bc4 1798175861 Merge v1/merge into v1/providers"
+      },
+      {
+        "name": "code-1",
+        "n": 267,
+        "id": 8,
+        "kind": "code",
+        "text": "let req = sample_prepared(\"gemini-4-neon\", ThinkingLevel::High, vec![u1, a1, t1, t2, note, queued], json!([]));",
+        "original": "    let req = sample_prepared(\"gemini-4-neon\", ThinkingLevel::High, vec![u1, a1, t1, t2, note, queued], json!([]));"
+      }
+    ]
+  ],
+  "index": {
+    "1/1": [
+      "3574c638511125c09b22afdd0772446d753cad3a",
+      "1798183573"
+    ],
+    "1/3": [
+      "fe5fd7e4baf2a64771d5ed93a3b3adcf4de8be7f",
+      "1798178867"
+    ],
+    "1/5": [
+      "8730eabb37c91ce265b2339cbe000c0048ee2850",
+      "1798181990"
+    ],
+    "1/7": [
+      "269238d389388c2561d3306588f0e58225e232eb",
+      "1798177817"
+    ],
+    "2/1": [
+      "5c447eda77cac2c7802f389d6fa970d7b3aa26f2",
+      "1798182372"
+    ],
+    "2/3": [
+      "ba453b6109187af7b5616a5e316bcb6479c6ca42",
+      "1798178713"
+    ],
+    "2/5": [
+      "805a730a453f9b1ef00eab841928dec5f30e1710",
+      "1798179692"
+    ],
+    "2/7": [
+      "8260f95b033b1d23a983fbb8a88603b9ff480e43",
+      "1798177264"
+    ],
+    "3/1": [
+      "97212bf9b1d61c7f421ad98a15c7ac271c648d4a",
+      "1798183188"
+    ],
+    "3/3": [
+      "dac7eaa001c38eb04af50d850583ece2dbb1bc62",
+      "1798178693"
+    ],
+    "3/5": [
+      "80f0636ed421c6602ddd587852706279fc4bd256",
+      "1798179688"
+    ],
+    "3/7": [
+      "a89cd0124cf98d6f774674848c9b49112ef2e102",
+      "1798176481"
+    ],
+    "4/1": [
+      "5412cb68946ee92cdf07b8aa1e6b9dc8f0bc1dc2",
+      "1798183006"
+    ],
+    "4/3": [
+      "48cb3f560a4f8a4152b856541ffc57dadfd8f949",
+      "1798178654"
+    ],
+    "4/5": [
+      "1cfd74f43dd4c81506eb6b9b5473fd5fe6dd2ce6",
+      "1798178598"
+    ],
+    "4/7": [
+      "3232badde3f57de9a1c0f017049063ac22ca3bc4",
+      "1798175861"
+    ]
+  },
+  "order": [
+    {
+      "reader": "r1",
+      "t": 1,
+      "p": 1,
+      "arm": "A",
+      "file": "runs/r1/1.png",
+      "width": 643,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "444f07351328664b10cb5412110480ac73cbf5fb81d8c3d03a99a3699626eab3",
+      "raw": [
+        "1|3574c638511125c09b22afdd0772446d753cad3a 1798183573 refactor(deploy): move the functions of deploy.ps1 to scripts/deploy/lib",
+        "2|call_id: CallId::new(\"missing_call_999\"),",
+        "3|fe5fd7e4baf2a64771d5ed93a3b3adcf4de8be7f 1798178867 Merge v1/merge into v1/bridges-js",
+        "4|content: \"{\\\"val\\\":1}\".to_owned(),",
+        "5|8730eaeb37c91ce265b2339cbe000c0048ee2850 1798181990 refactor(bridge): the checks of send_turn in a file of their own",
+        "6|while let Some(ev) = next_event(&mut model_stream).await {",
+        "7|269238d389388c25d1a336d588f8e68225e232eb 1798177817 Merge v1/merge into v1/ports: the quota in the status row of a phone",
+        "8|\"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },"
+      ]
+    },
+    {
+      "reader": "r1",
+      "t": 2,
+      "p": 3,
+      "arm": "D",
+      "file": "runs/r1/2.png",
+      "width": 678,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "cec23a9b79943a423af6a77a7e4fb63b0c381b23c00819dd3d544e6ec4f5386c",
+      "raw": [
+        "1|1798183188 Merge v1/merge: a session can stop its subagents and tell them something",
+        "2|let (cid2, _native2) = collect_once().await;",
+        "3|1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS",
+        "4|assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));",
+        "5|\"1798179688 feat(bridge): name a Node.js that is too old",
+        "6|\"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+        "7|1798174611 refactor(tools): the tests of model_view and apply_patch in files of their own",
+        "8|content: r#\"{\"ok\":true}\"#.into(),"
+      ]
+    },
+    {
+      "reader": "r1",
+      "t": 3,
+      "p": 4,
+      "arm": "B",
+      "file": "runs/r1/3.png",
+      "width": 723,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "b0a21d675a5438a572f722fd31001e3667349e82d3fcd0e23b3601aa03f3309a",
+      "raw": [
+        "1|5412cb68946ee92cdf07b8aa1e6b9dc8f0bc1dc2 1798183006 Merge v1/parity-server: one name for the way of a request to its model",
+        "2|let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());",
+        "3|48cb3f560a4f8a4152b856541ffc57dadfd8f949 1798178654 Merge v1/server-b: the tool server of the bridges by topic, exports and windows in steps",
+        "4|let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];",
+        "5|1cf074f43dd4c8156e6b6b9?b5473d5f6edd2ce6 1798178598 Merge v1/merge into v1/docs",
+        "6|assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));",
+        "7|3232badde3f57de9a1c0f0170490638c22?c3bb4 1798175861 Merge v1/merge into v1/providers",
+        "8|let req = sample_prepared(\"gemini-4-neon\", vec![u1, a1, t1, t2, note, queued], json!([]));"
+      ]
+    },
+    {
+      "reader": "r1",
+      "t": 4,
+      "p": 2,
+      "arm": "C",
+      "file": "runs/r1/4.png",
+      "width": 748,
+      "height": 97,
+      "ys": [
+        4,
+        15,
+        26,
+        37,
+        48,
+        59,
+        70,
+        81
+      ],
+      "sha": "793b992420b5986f60d158a70a4a9d34d0523b58a7a2accc8fd74648e5812406",
+      "raw": [
+        "1|5c447eda77cac2c7802f389d6fa970d7b3aa26f2 1798182372 refactor(bridge): cut json_strip.mjs into tail-strip/",
+        "2|assert!(cid1.as_str().starts_with(\"gemini_call_\"));",
+        "3|ba455b6109187af7b5616a5e316bcb6479c6ca42 1798178713 Merge v1/tools: the browser on Linux and macOS, and a browser without the account of the user",
+        "4|input: json!({ \"n\": 1 }),",
+        "5|805a730a453f9beef00eab841928dec5f30e1710 1798179692 Merge v1/merge into v1/server-b",
+        "6|let call = || json!({ \"functionCall\": { \"name\": \"f\" } });",
+        "7|8260f95b033b1d23a983fbb8a88603b9ff480e43 1798177264 refactor(server): bridge_mcp in files by topic",
+        "8|vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+      ]
+    },
+    {
+      "reader": "r2",
+      "t": 1,
+      "p": 2,
+      "arm": "D",
+      "file": "runs/r2/1.png",
+      "width": 543,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "359171211e96d51932d1f1a34d08d684905384a20ffff5cc8baf6cc43f026210",
+      "raw": [
+        "1|1798182372 refactor(bridge): cut jsonl_strip.mjs into tail-strip/",
+        "2|assert!(cid1.as_str().starts_with(\"gemini_call_\"));",
+        "3|1798178713 Merge v1/tools: the browser on Linux and macOS, and a browser without the account of the user",
+        "4|input: json!({ \"n\": 1 }),",
+        "5|1798179692 Merge v1/merge into v1/server-b",
+        "6|let call = || json!({ \"functionCall\": { \"name\": \"f\" } });",
+        "7|1798177246 refactor(server): bridge_rpc in files by topic",
+        "8|vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+      ]
+    },
+    {
+      "reader": "r2",
+      "t": 2,
+      "p": 4,
+      "arm": "A",
+      "file": "runs/r2/2.png",
+      "width": 723,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "0204b7374d8936ad0aa496d8ecf50525937f7a85e655aa4643b4660fb3d6bba2",
+      "raw": [
+        "1|5412cb68946ee92cdf07b8aa1e6b9dc8f0bc1dc2 1798183006 Merge v1/parity-server: one name for the way of a request to its model",
+        "2|let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());",
+        "3|48cb3f560a4f8a4152b856541ffc57dadfd8f949 1798178654 Merge v1/server-b: the tool server of the bridges by topic, exports and windows in steps",
+        "4|let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];",
+        "5|1cf074f43dd4c81506eb6b9b547f3d5fe6dd2ec6 1798178598 Merge v1/merge into v1/docs",
+        "6|assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));",
+        "7|3232beade3f57de9a1cf01704906e3ac22cf3b4a 1798175361 Merge v1/merge into v1/providers",
+        "8|let req = sample_prepared(\"gemini-4-neon\", ThinkingLevel::High, vec![u1, a1, t1, t2, note, queued], json!([]));"
+      ]
+    },
+    {
+      "reader": "r2",
+      "t": 3,
+      "p": 3,
+      "arm": "C",
+      "file": "runs/r2/3.png",
+      "width": 678,
+      "height": 97,
+      "ys": [
+        4,
+        15,
+        26,
+        37,
+        48,
+        59,
+        70,
+        81
+      ],
+      "sha": "175bf87bdd696a9c6a84351504a2a4219fa06c142cf336e2232746fa42f8aad1",
+      "raw": [
+        "1|97212bf9b1d61c7f421ad98a15c7ac271c648d4a 1798183188 Merge v1/merge: a session can stop its subagents and tell them something",
+        "2|let (cid2, _native2) = collect_once().await;",
+        "3|dacfeaa001c38eb04af50d805905ace2dbb1bc62 1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS",
+        "4|assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));",
+        "5|80f4636ed421c6602ddd587852706279fc4bd256 1798179688 feat(bridge): name a Node.js that is too old",
+        "6|data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+        "7|a89cd0124cf98d6f774674848c9b49112ef2e102 1798176481 refactor(tools): the tests of model_view and apply_patch in files of their own",
+        "8|content: r#\"{\"ok\":true}\"#.into(),"
+      ]
+    },
+    {
+      "reader": "r2",
+      "t": 4,
+      "p": 1,
+      "arm": "B",
+      "file": "runs/r2/4.png",
+      "width": 643,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "05a0fd9cd69dc227e7e44a0419770380790c17f6a05dab845c5e3e4b5a99494a",
+      "raw": [
+        "1|3574c638511125c09b22afdd0772446d753cad3a 1798183573 refactor(deploy): move the functions of deploy.ps1 to scripts/deploy/lib",
+        "2|call_id: CallId::new(\"missing_call_999\"),",
+        "3|fe5fd7e4baf2a64771d5ed93a3b3adcf4de9be7f 1798178867 Merge v1/merge into v1/bridges-js",
+        "4|content: \"{\\\"val\\\":1}\".to_owned(),",
+        "5|8730eabb37c91ce665b2339cbe000c0048ee2850 1798181990 refactor(bridge): the checks of send_turn in a file of their own",
+        "6|while let Some(ev) = next_event(&mut model_stream).await {",
+        "7|269238d389388e2561da336588f8c58225e232eb 1798177317 Merge v1/merge into v1/ports: the quota in the status row of a phone",
+        "8|\"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },"
+      ]
+    },
+    {
+      "reader": "r3",
+      "t": 1,
+      "p": 3,
+      "arm": "B",
+      "file": "runs/r3/1.png",
+      "width": 678,
+      "height": 83,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        41,
+        50,
+        60,
+        69
+      ],
+      "sha": "234302f53329f48d153806890deccd1cd8e474baf16a90bb369247d666547ca0",
+      "raw": [
+        "1|97212bf9b1d61c7f421ad98a15c7ac271c648d4a 1798183188 Merge v1/merge: a session can stop its subagents and tell them something",
+        "2|let (cid2, _native2) = collect_once().await;",
+        "3|dac7eaa001c38eb04af50d850583ecc2dbb1bc62 1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS",
+        "4|assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));",
+        "5|80f0636ed421c6602ddd587852706279fc4bd256 1798179688 feat(bridge): name a Node.js that is too old",
+        "6|\"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+        "7|a89cd0124ef98ddf774674848c9b49112ef2e102 1798176481 refactor(tools): the tests of model_view and apply_patch in files of their own",
+        "8|content: r#\"{\"ok\":true}\"#.into(),"
+      ]
+    },
+    {
+      "reader": "r3",
+      "t": 2,
+      "p": 1,
+      "arm": "C",
+      "file": "runs/r3/2.png",
+      "width": 643,
+      "height": 97,
+      "ys": [
+        4,
+        15,
+        26,
+        37,
+        48,
+        59,
+        70,
+        81
+      ],
+      "sha": "8646408b49f308ca459bf85df302854519ab3208721fab5117abad90ebc43358",
+      "raw": [
+        "1|3574c638511125c09b22afdd0772446d753cad3a 1798183573 refactor(deploy): move the functions of deploy.ps1 to scripts/deploy/lib",
+        "2|call_id: CallId::new(\"missing_call_999\"),",
+        "3|fe5fd7e4baf2a64771d5ed93a3b3adcf4de0be7f 1798178867 Merge v1/merge into v1/bridges-js",
+        "4|content: \"{\\\"val\\\":1}\".to_owned(),",
+        "5|8730eabb37c91ce265b2339cbe000c0048ee2850 1798181990 refactor(bridge): the checks of send_turn in a file of their own",
+        "6|while let Some(ev) = next_event(&mut model_stream).await {",
+        "7|269238d389388c2561d3306588f0e58225e232eb 1798177817 Merge v1/merge into v1/ports: the quota in the status row of a phone",
+        "8|\"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },"
+      ]
+    },
+    {
+      "reader": "r3",
+      "t": 3,
+      "p": 2,
+      "arm": "A",
+      "file": "runs/r3/3.png",
+      "width": 748,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "4733e08554947d2b0780ad46402517aae9b2dfaee50d2de4efc5d73452aa7c6f",
+      "raw": [
+        "1|5c447eda77cac2c7802f389d6fa970d7b3aa26f2 1798182372 refactor(bridge): cut jsonl_strip.mjs into tail-strip/",
+        "2|assert!(cid1.as_str().starts_with(\"gemini_call_\"));",
+        "3|ba453b6109187af7b5616a5e316bcb6479c6ca42 1798178713 Merge v1/tools: the browser on Linux and macOS, and a browser without the account of the user",
+        "4|input: json!({ \"n\": 1 }),",
+        "5|805a730a453f9b1ef00ea8b41928dec5f30e1710 1798179692 Merge v1/merge into v1/server-b",
+        "6|let call = || json!({ \"functionCall\": { \"name\": \"f\" } });",
+        "7|8260c95b031b1d23a983fbba88603b9afff40e43 1798177264 refactor(server): bridge_mcp in files by topic",
+        "8|vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+      ]
+    },
+    {
+      "reader": "r3",
+      "t": 4,
+      "p": 4,
+      "arm": "D",
+      "file": "runs/r3/4.png",
+      "width": 578,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "e14ef30604adb33c3ae6358c4ace897bf32f62a6aa6cc911d77e5f012ec20ce7",
+      "raw": [
+        "1|1798183006 Merge v1/parity-server: one name for the way of a request to its model",
+        "2|let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());",
+        "3|1798178654 Merge v1/server-b: the tool server of the bridges by topic, exports and windows in steps",
+        "4|let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];",
+        "5|1798178598 Merge v1/merge into v1/docs",
+        "6|assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));",
+        "7|1798175861 Merge v1/merge into v1/providers",
+        "8|let req = sample_prepared(\"gemini-4-neon\", ThinkingLevel::High, vec![u1, a1, t1, t2, note, queued], json!([]));"
+      ]
+    },
+    {
+      "reader": "r4",
+      "t": 1,
+      "p": 4,
+      "arm": "C",
+      "file": "runs/r4/1.png",
+      "width": 723,
+      "height": 97,
+      "ys": [
+        4,
+        15,
+        26,
+        37,
+        48,
+        59,
+        70,
+        81
+      ],
+      "sha": "ec46c53058014b7fdd24c87afd171253733d7d905ad8302d910774ccf0dc3f8a",
+      "raw": [
+        "1|5412cb68946ee92cdf07b8aa1e6b9dc8f0bc1dc2 1798183006 Merge v1/parity-server: one name for the way of a request to its model",
+        "2|let user_msg = sample_message(\"u1\", 2, Role::User, vec![Block::Text { text: \"go\".to_owned() }], Vec::new());",
+        "3|48cb3f560a4f8a4152b856541ffc57dadfd6f949 1798178654 Merge v1/server-b: the tool server of the bridges by topic, exports and windows in step",
+        "4|let replayed_fc = &contents[1][\"parts\"][0][\"functionCall\"];",
+        "5|1cf074f43dd4c81506e6b9b5473fd5fe6ddc2ce6 1798178598 Merge v1/merge into v1/docs",
+        "6|assert_eq!(parts, joined.map_or(vec![first, second], |part| vec![part]));",
+        "7|3232badde3f57de9a1c0f017049063ac22ca3bc4 1798175861 Merge v1/merge into v1/providers",
+        "8|let req = sample_prepared(\"gemini-4-neon\", ThinkingLevel::High, vec![u1, a1, t1, t2, note, queued], json!([]));"
+      ]
+    },
+    {
+      "reader": "r4",
+      "t": 2,
+      "p": 2,
+      "arm": "B",
+      "file": "runs/r4/2.png",
+      "width": 748,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "f2ad49bfb1d56078f6d2aa84e5ea5a9f5b9991befc4f2aa05da6cc93593c89ed",
+      "raw": [
+        "1|5c447eda77cac2c7802f389d6fa970d7b3aa26f2 1798182372 refactor(bridge): cut jsonl_strip.mjs into tail-strip/",
+        "2|assert!(cid1.as_str().starts_with(\"gemini_call_\"));",
+        "3|ba453b6109187af7b5616a5e316bcb6479c6ca42 1798178713 Merge v1/tools: the browser on Linux and macOS, and a browser without the account of the user",
+        "4|input: json!({ \"n\": 1 }),",
+        "5|805a730a453f9bfefe0ea8b41928dec5f30e1710 1798179692 Merge v1/merge into v1/server-b",
+        "6|let call =   json!({ \"functionCall\": { \"name\": \"f\" } });",
+        "7|826fc95b33b1d23a983fb68a88603b9f45990e43 1798177764 refactor(server): bridge_mcp in files by topic",
+        "8|vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+      ]
+    },
+    {
+      "reader": "r4",
+      "t": 3,
+      "p": 1,
+      "arm": "D",
+      "file": "runs/r4/3.png",
+      "width": 438,
+      "height": 81,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        40,
+        49,
+        58,
+        67
+      ],
+      "sha": "bffd4da24aee9c38ef360b5ae8cfda77fdce32205aa5e8a3dcf712c25115fe3d",
+      "raw": [
+        "1|1798183573 refactor(deploy): move the functions of deploy.ps1 to scripts/deploy/lib",
+        "2|call_id: CallId::new(\"missing_call_999\"),",
+        "3|1798178867 Merge v1/merge into v1/bridges-js",
+        "4|content: \"{\\\"val\\\":1}\".to_owned(),",
+        "5|1798181990 refactor(bridge): the checks of send_turn in a file of their own",
+        "6|while let Some(ev) = next_event(&mut model_stream).await {",
+        "7|1798177871 Merge v1/merge into v1/parts: the quota in the status row of a phone",
+        "8|\"functionCall\": { \"id\": \"fc_1\", \"name\": \"run_code\", \"args\": {\"code\": \"1\"} },"
+      ]
+    },
+    {
+      "reader": "r4",
+      "t": 4,
+      "p": 3,
+      "arm": "A",
+      "file": "runs/r4/4.png",
+      "width": 678,
+      "height": 83,
+      "ys": [
+        4,
+        13,
+        22,
+        31,
+        41,
+        50,
+        60,
+        69
+      ],
+      "sha": "736ccf0fef1a47bf632391fa9b6f97dff80924be7c163d491992a1087847f20a",
+      "raw": [
+        "1|97212bf9b1d61c7f421ad98a15c7ac271c648d4a 1798183188 Merge v1/merge: a session can stop its subagents and tell them something",
+        "2|let (cid2, _native2) = collect_once().await;",
+        "3|dac7eaa001c38eb04af50d850583ece2dbb1bc62 1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS",
+        "4|assert_eq!(replayed_fr[\"response\"], json!({ \"val\": 1 }));",
+        "5|80f0636ed421c6602ddd587852706279fc4bd256 1798179688 feat(bridge): name a Node.js that is too old",
+        "6|\"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+        "7|a89cdd124cf98ddf774674848c9b49112ef2e102 1798176481 refactor(tools): the tests of model_view and apply_patch in files of their own",
+        "8|content: r#\"{\"ok\":true}\"#.into(),"
+      ]
+    }
+  ],
+  "tokens": {
+    "tokenizer": "o200k_base",
+    "body": [
+      246,
+      249,
+      261,
+      292
+    ],
+    "numbered": [
+      261,
+      265,
+      276,
+      308
+    ],
+    "without_id": [
+      153,
+      152,
+      171,
+      192
+    ],
+    "code_only": [
+      68,
+      75,
+      86,
+      116
+    ],
+    "image_estimates": {
+      "A": [
+        75.6,
+        86.4,
+        79.2,
+        82.8
+      ],
+      "B": [
+        75.6,
+        86.4,
+        79.2,
+        82.8
+      ],
+      "C": [
+        100.8,
+        115.2,
+        105.6,
+        110.4
+      ],
+      "D": [
+        50.4,
+        61.2,
+        79.2,
+        68.4
+      ]
+    },
+    "text_retrieval": [
+      179,
+      180,
+      198,
+      220
+    ],
+    "text_retrieval_compact": [
+      168,
+      168,
+      186,
+      208
+    ]
+  },
+  "retrieval": {
+    "requests": "每题找一条最符合要求的原始记录，返回页号/紫色行号。找不到填 NONE。不要抄录正文。\n01 哪个提交把处理 JSONL 的脚本拆进了单独目录？\n02 哪行代码通过映射加默认值来断言合并后的结果？\n03 哪个提交把 PowerShell 部署函数移到了脚本库？\n04 哪个提交把两个工具的测试分别放进各自文件？\n05 哪行源码把工具执行相关的编号放进了历史备注？\n06 哪行是对候选响应分片的转义字符串，其中含思考标志？\n07 哪个提交把 Git 的默认分支从 master 改为 main？\n08 哪个合并提交提到按主题、导出和窗口分步处理工具服务器？\n09 哪行展示了同时带调用 ID、工具名和实参的函数调用对象？\n10 哪行直接比较了回放结果的 response 字段和带 val 的 JSON？\n11 哪个提交专门把桥接的 MCP 相关代码按主题分文件？\n12 哪行构造了一次使用高推理强度的请求？\n13 哪条是合入 JS 桥接分支的记录？\n14 哪行源码把 HTTP 请求的超时设成了 30 秒？\n",
+    "key": "2/1\n4/6\n1/1\n3/7\n2/8\n3/6\nNONE\n4/3\n1/8\n3/4\n2/7\n4/8\n1/3\nNONE\n",
+    "frozen": {
+      "requests": "d2ab7a941c7d0f15e80cca8a8761404ca4119186499167fa1c64c8fd07e9ecc2",
+      "key": "f4ac3b8454d1fb36ffaaafc575a573462237c64b63b1c3a0dddd6b00a0195501"
+    },
+    "image": [
+      "2/1",
+      "4/6",
+      "1/1",
+      "3/7",
+      "2/8",
+      "3/6",
+      "NONE",
+      "4/3",
+      "1/8",
+      "3/4",
+      "2/7",
+      "4/8",
+      "1/7",
+      "NONE"
+    ],
+    "plain": [
+      "2/1",
+      "4/6",
+      "1/1",
+      "3/7",
+      "2/8",
+      "3/6",
+      "NONE",
+      "4/3",
+      "1/8",
+      "3/4",
+      "2/7",
+      "4/8",
+      "1/3",
+      "NONE"
+    ]
+  }
+}
