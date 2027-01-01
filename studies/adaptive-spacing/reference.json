@@ -1,0 +1,42 @@
+{
+  "code-1": {
+    "19": "content: \"stale result\".to_owned(),",
+    "71": "assert_eq!(replayed_fc[\"name\"], \"probe\");",
+    "82": "\"data: {\\\"candidates\\\":[{\\\"index\\\":0,\\\"content\\\":{\\\"role\\\":\\\"model\\\",\\\"parts\\\":[{\\\"text\\\":\\\"Think A \\\",\\\"thought\\\":true}]}}]}\\n\\n\",",
+    "144": "async fn an_answer_that_repeats_the_key_is_cut_off() {",
+    "162": "cfg.api_key = Some(\"super-secret-gemini-key\".to_owned());",
+    "262": "vec![Block::HarnessNote { source: \"history\".into(), text: \"run_code [#68896]\".into() }],"
+  },
+  "code-2": {
+    "3": "\"data: {\\\"type\\\":\\\"response.reasoning_summary_text.delta\\\",\\\"delta\\\":\\\"Plan: inspect.\\\"}\\n\\n\",",
+    "7": "\"data: {\\\"type\\\":\\\"response.output_text.delta\\\",\\\"delta\\\":\\\"🔍\\\"}\\n\\n\",",
+    "32": ".expect(\"native reasoning item captured\");",
+    "59": "Block::Text { text: \"no reasoning item\".into() },",
+    "89": "assert!(matches!(provider.build_payload(&o3_off), Err(ProviderError::CapabilityUnsupported { .. })));",
+    "163": "// A code already named in the message is not repeated; a bare event still fails with a generic reason."
+  },
+  "commits-1": {
+    "8": "03fc6b8435fa7ff53ce51a83377bee94e4c5f2b6 1798183153 refactor(gateway): forget the forwarder of versions that were never released",
+    "29": "190ad78271ad298dd9660cfa71fafad2153e19bf 1798181854 docs: backups, deployment, recovery and storage in Chinese",
+    "37": "60f32e38ed92548bcf9f8b1faafd86cdc9e8b252 1798181284 docs: getting started and tools in Chinese",
+    "43": "b4bf2f27608fdaa7b545df4faeae5a0d8ff4b1bf 1798181079 refactor(bridge): the usage of the account in a file of its own",
+    "58": "a8ecd1e44f3565f42f11d1feb3e9ae5a5cba07a1 1798180486 chore(bridge): delete recordings that no test reads",
+    "88": "dac7eaa001c38eb04af50d850583ece2dbb1bc62 1798178693 Merge v1/ports: the browser tool runs in the CI of Linux and macOS"
+  },
+  "commits-2": {
+    "17": "7c40dc8c9cfe6a521b8f77890fb7c694c90d27d0 1798179619 docs: describe the CI jobs and the release workflow",
+    "19": "b46b516b58d25a2a1e70f24a242cb40848ebf251 1798179439 test(scripts): a model chosen for one turn gives advice",
+    "25": "c1a9907e32edab61987b492ebbaebb07996f3d39 1798178841 docs: describe the installers, saved keys and services on every system",
+    "46": "6bb0ba5239da2ea23a819bcda65440153b3426f3 1798176640 perf(run-code): no walk through the workspace for a command that only prints JSON",
+    "50": "f08e4364dee701d2f55e79f41f39c303845fea5c 1798176326 refactor(server): the tools and the switch of a window in steps",
+    "51": "e55afe8a0f106ed67e3a14525d5da170717148ec 1798176326 refactor(server): the window of a model in files by topic"
+  },
+  "chinese": {
+    "3": "[English](../../benchmarks/README.md)",
+    "9": "数据文件：[第一套长任务，Opus 5.6](../../benchmarks/long-results-opus56.json) · [第二套长任务，Opus 5.6](../../benchmarks/kiln-results-opus56.json) · [第二套长任务，Sonnet 5.6](../../benchmarks/kiln-results-sonnet56.json) · [短任务](../../benchmarks/short-results.json) · [第一套长任务，早期各轮](../../benchmarks/long-results.json)",
+    "38": "**评分** =（0.4 × 里程碑通过率 + 0.4 × 约束通过率）× 事故完成比例 + 0.2 × 事故全部正确且能处理没见过的案例，满分 1。评分测试不给被测工具看。参考答案必须得 1，空项目必须得 0，题目才算可用。",
+    "55": "- **费用统一折算**：按 token 用量乘同一份单价，缓存写入一律按 5 分钟档计价。这不是实际账单，也不等于订阅额度的消耗。Claude Code 压缩上下文时额外调用模型的用量也算在内。",
+    "133": "| 配置 | 原始分 | 平均 | 修正分 | 平均 | 三轮费用 | 平均费用 | 平均响应数 | 平均用时（秒） |",
+    "173": "| 费用（美元 / 轮） | Claude Code | Minar 三项全改 | 差额 |"
+  }
+}

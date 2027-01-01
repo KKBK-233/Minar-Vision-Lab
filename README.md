@@ -1,8 +1,14 @@
 # Minar Vision Lab
 
-[汉字与混排](studies/chinese/) · [Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [六列隔离复测](studies/six-only/) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
+[自适应行距](studies/adaptive-spacing/) · [汉字与混排](studies/chinese/) · [Harness 混合记录](studies/harness/) · [Opus 5.6 与 Astra 同题对照](runs/opus-5.6/) · [复测指南](OPUS.md) · [六列隔离复测](studies/six-only/) · [英文题](studies/english/) · [4×8 字母表](studies/alphabet/) · [周期分析](studies/period/) · [早期实验](previous/)
 
 把文字排进更小的图片，能省多少输入，又会读错什么？这个独立实验受 [wdsewdser-bit/minar](https://github.com/wdsewdser-bit/minar) 启发。我们用合成随机串测字形和样式，用上游文档、代码和提交记录测整行转录，分开报告直接读图、索引回查和 token 估算。
+
+## 自适应行距能否保住代码和提交 ID？
+
+[四种排版实测与复算](studies/adaptive-spacing/) · [盲读题图和提示](studies/adaptive-spacing/RETEST.md) · [逐组成绩](studies/adaptive-spacing/summary.csv) · [提交 ID 回放](studies/adaptive-spacing/replay.csv)
+
+保守自适应将五份上游文档的图片块数从 6,130 降到 5,579，少 8.99%。字符得分从 99.06% 到 99.07%，整行全对却从 78/90 降到 66/90。代码有 7 次仅漏首字符，提交记录的 9 次错答全都只错 ID。保留原版代码、仅压缩日志与中文，结合原始快照回查 ID，离线组合估算少 5.76% 图片块。组合未在同一上下文验证，未实测账单。
 
 ## 中文盲读与找行
 
